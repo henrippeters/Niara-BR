@@ -33,3 +33,5 @@ Uma consulta apta à avaliação jurídica identifica autoridade, território, d
 Os monitores temáticos registram a resposta das URLs cadastradas e preservam alterações por hash. Mudança no HTML pode ser editorial. Acompanhamento do mesmo endereço e descoberta de atos novos no DOU, no Federal Register e nos índices de cada emissor são controles distintos. O ingresso de novas séries e atos fora dos inventários continua parte da curadoria.
 
 [Retrato reproduzível dos repositórios em 03/12/2026](edicao-2026-12-03.json) · [Roadmap de cobertura](../ROADMAP-FEDERAL.md)
+
+[Plano de aceleração, países e preparação de pedidos](fevereiro-2027.md)

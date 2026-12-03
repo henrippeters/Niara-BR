@@ -1,0 +1,502 @@
+{
+  "corte": "2026-12-03",
+  "premissas": "América Latina: recorte operacional de 20 países soberanos de línguas românicas, incluindo Brasil e Haiti. Belize, Guianas e Caribe adicional ficam para delimitação comercial; territórios dependentes requerem enquadramento próprio. Os portais são pontos de descoberta, não evidência de admissibilidade ou de competência exclusiva.",
+  "linhas": [
+    {
+      "id": "BR",
+      "escopo": "todas as áreas do direito federal; estados e municípios em etapa futura",
+      "estado": "acervos em formação",
+      "repositorio": "Niara-BR"
+    },
+    {
+      "id": "US",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "parcial",
+      "repositorio": "SEC-EUA",
+      "descoberta": [
+        "https://www.sec.gov/rules-regulations",
+        "https://www.cftc.gov/"
+      ]
+    },
+    {
+      "id": "CA",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "inventário preliminar",
+      "descoberta": [
+        "https://www.securities-administrators.ca/crypto-platforms-regulation-and-enforcement-actions/",
+        "https://fintrac-canafe.canada.ca/"
+      ],
+      "nota": "Identificar província ou território competente para a operação."
+    },
+    {
+      "id": "EU",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "primeira edição",
+      "repositorio": "MiCA-ESMA-EU",
+      "descoberta": [
+        "https://eur-lex.europa.eu/",
+        "https://www.esma.europa.eu/",
+        "https://www.eba.europa.eu/"
+      ]
+    },
+    {
+      "id": "AT",
+      "bloco": "EU",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "a triar; cobertura nacional pendente",
+      "descoberta": [
+        "https://n-lex.europa.eu/n-lex/",
+        "https://www.esma.europa.eu/"
+      ],
+      "proxima_evidencia": "autoridade nacional por atividade, legislação de transposição quando aplicável, procedimento e idioma"
+    },
+    {
+      "id": "BE",
+      "bloco": "EU",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "a triar; cobertura nacional pendente",
+      "descoberta": [
+        "https://n-lex.europa.eu/n-lex/",
+        "https://www.esma.europa.eu/"
+      ],
+      "proxima_evidencia": "autoridade nacional por atividade, legislação de transposição quando aplicável, procedimento e idioma"
+    },
+    {
+      "id": "BG",
+      "bloco": "EU",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "a triar; cobertura nacional pendente",
+      "descoberta": [
+        "https://n-lex.europa.eu/n-lex/",
+        "https://www.esma.europa.eu/"
+      ],
+      "proxima_evidencia": "autoridade nacional por atividade, legislação de transposição quando aplicável, procedimento e idioma"
+    },
+    {
+      "id": "HR",
+      "bloco": "EU",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "a triar; cobertura nacional pendente",
+      "descoberta": [
+        "https://n-lex.europa.eu/n-lex/",
+        "https://www.esma.europa.eu/"
+      ],
+      "proxima_evidencia": "autoridade nacional por atividade, legislação de transposição quando aplicável, procedimento e idioma"
+    },
+    {
+      "id": "CY",
+      "bloco": "EU",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "a triar; cobertura nacional pendente",
+      "descoberta": [
+        "https://n-lex.europa.eu/n-lex/",
+        "https://www.esma.europa.eu/"
+      ],
+      "proxima_evidencia": "autoridade nacional por atividade, legislação de transposição quando aplicável, procedimento e idioma"
+    },
+    {
+      "id": "CZ",
+      "bloco": "EU",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "a triar; cobertura nacional pendente",
+      "descoberta": [
+        "https://n-lex.europa.eu/n-lex/",
+        "https://www.esma.europa.eu/"
+      ],
+      "proxima_evidencia": "autoridade nacional por atividade, legislação de transposição quando aplicável, procedimento e idioma"
+    },
+    {
+      "id": "DK",
+      "bloco": "EU",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "a triar; cobertura nacional pendente",
+      "descoberta": [
+        "https://n-lex.europa.eu/n-lex/",
+        "https://www.esma.europa.eu/"
+      ],
+      "proxima_evidencia": "autoridade nacional por atividade, legislação de transposição quando aplicável, procedimento e idioma"
+    },
+    {
+      "id": "EE",
+      "bloco": "EU",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "a triar; cobertura nacional pendente",
+      "descoberta": [
+        "https://n-lex.europa.eu/n-lex/",
+        "https://www.esma.europa.eu/"
+      ],
+      "proxima_evidencia": "autoridade nacional por atividade, legislação de transposição quando aplicável, procedimento e idioma"
+    },
+    {
+      "id": "FI",
+      "bloco": "EU",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "a triar; cobertura nacional pendente",
+      "descoberta": [
+        "https://n-lex.europa.eu/n-lex/",
+        "https://www.esma.europa.eu/"
+      ],
+      "proxima_evidencia": "autoridade nacional por atividade, legislação de transposição quando aplicável, procedimento e idioma"
+    },
+    {
+      "id": "FR",
+      "bloco": "EU",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "a triar; cobertura nacional pendente",
+      "descoberta": [
+        "https://n-lex.europa.eu/n-lex/",
+        "https://www.esma.europa.eu/"
+      ],
+      "proxima_evidencia": "autoridade nacional por atividade, legislação de transposição quando aplicável, procedimento e idioma"
+    },
+    {
+      "id": "DE",
+      "bloco": "EU",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "a triar; cobertura nacional pendente",
+      "descoberta": [
+        "https://n-lex.europa.eu/n-lex/",
+        "https://www.esma.europa.eu/"
+      ],
+      "proxima_evidencia": "autoridade nacional por atividade, legislação de transposição quando aplicável, procedimento e idioma"
+    },
+    {
+      "id": "GR",
+      "bloco": "EU",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "a triar; cobertura nacional pendente",
+      "descoberta": [
+        "https://n-lex.europa.eu/n-lex/",
+        "https://www.esma.europa.eu/"
+      ],
+      "proxima_evidencia": "autoridade nacional por atividade, legislação de transposição quando aplicável, procedimento e idioma"
+    },
+    {
+      "id": "HU",
+      "bloco": "EU",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "a triar; cobertura nacional pendente",
+      "descoberta": [
+        "https://n-lex.europa.eu/n-lex/",
+        "https://www.esma.europa.eu/"
+      ],
+      "proxima_evidencia": "autoridade nacional por atividade, legislação de transposição quando aplicável, procedimento e idioma"
+    },
+    {
+      "id": "IE",
+      "bloco": "EU",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "a triar; cobertura nacional pendente",
+      "descoberta": [
+        "https://n-lex.europa.eu/n-lex/",
+        "https://www.esma.europa.eu/"
+      ],
+      "proxima_evidencia": "autoridade nacional por atividade, legislação de transposição quando aplicável, procedimento e idioma"
+    },
+    {
+      "id": "IT",
+      "bloco": "EU",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "a triar; cobertura nacional pendente",
+      "descoberta": [
+        "https://n-lex.europa.eu/n-lex/",
+        "https://www.esma.europa.eu/"
+      ],
+      "proxima_evidencia": "autoridade nacional por atividade, legislação de transposição quando aplicável, procedimento e idioma"
+    },
+    {
+      "id": "LV",
+      "bloco": "EU",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "a triar; cobertura nacional pendente",
+      "descoberta": [
+        "https://n-lex.europa.eu/n-lex/",
+        "https://www.esma.europa.eu/"
+      ],
+      "proxima_evidencia": "autoridade nacional por atividade, legislação de transposição quando aplicável, procedimento e idioma"
+    },
+    {
+      "id": "LT",
+      "bloco": "EU",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "a triar; cobertura nacional pendente",
+      "descoberta": [
+        "https://n-lex.europa.eu/n-lex/",
+        "https://www.esma.europa.eu/"
+      ],
+      "proxima_evidencia": "autoridade nacional por atividade, legislação de transposição quando aplicável, procedimento e idioma"
+    },
+    {
+      "id": "LU",
+      "bloco": "EU",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "a triar; cobertura nacional pendente",
+      "descoberta": [
+        "https://n-lex.europa.eu/n-lex/",
+        "https://www.esma.europa.eu/"
+      ],
+      "proxima_evidencia": "autoridade nacional por atividade, legislação de transposição quando aplicável, procedimento e idioma"
+    },
+    {
+      "id": "MT",
+      "bloco": "EU",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "a triar; cobertura nacional pendente",
+      "descoberta": [
+        "https://n-lex.europa.eu/n-lex/",
+        "https://www.esma.europa.eu/"
+      ],
+      "proxima_evidencia": "autoridade nacional por atividade, legislação de transposição quando aplicável, procedimento e idioma"
+    },
+    {
+      "id": "NL",
+      "bloco": "EU",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "a triar; cobertura nacional pendente",
+      "descoberta": [
+        "https://n-lex.europa.eu/n-lex/",
+        "https://www.esma.europa.eu/"
+      ],
+      "proxima_evidencia": "autoridade nacional por atividade, legislação de transposição quando aplicável, procedimento e idioma"
+    },
+    {
+      "id": "PL",
+      "bloco": "EU",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "a triar; cobertura nacional pendente",
+      "descoberta": [
+        "https://n-lex.europa.eu/n-lex/",
+        "https://www.esma.europa.eu/"
+      ],
+      "proxima_evidencia": "autoridade nacional por atividade, legislação de transposição quando aplicável, procedimento e idioma"
+    },
+    {
+      "id": "PT",
+      "bloco": "EU",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "a triar; cobertura nacional pendente",
+      "descoberta": [
+        "https://n-lex.europa.eu/n-lex/",
+        "https://www.esma.europa.eu/"
+      ],
+      "proxima_evidencia": "autoridade nacional por atividade, legislação de transposição quando aplicável, procedimento e idioma"
+    },
+    {
+      "id": "RO",
+      "bloco": "EU",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "a triar; cobertura nacional pendente",
+      "descoberta": [
+        "https://n-lex.europa.eu/n-lex/",
+        "https://www.esma.europa.eu/"
+      ],
+      "proxima_evidencia": "autoridade nacional por atividade, legislação de transposição quando aplicável, procedimento e idioma"
+    },
+    {
+      "id": "SK",
+      "bloco": "EU",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "a triar; cobertura nacional pendente",
+      "descoberta": [
+        "https://n-lex.europa.eu/n-lex/",
+        "https://www.esma.europa.eu/"
+      ],
+      "proxima_evidencia": "autoridade nacional por atividade, legislação de transposição quando aplicável, procedimento e idioma"
+    },
+    {
+      "id": "SI",
+      "bloco": "EU",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "a triar; cobertura nacional pendente",
+      "descoberta": [
+        "https://n-lex.europa.eu/n-lex/",
+        "https://www.esma.europa.eu/"
+      ],
+      "proxima_evidencia": "autoridade nacional por atividade, legislação de transposição quando aplicável, procedimento e idioma"
+    },
+    {
+      "id": "ES",
+      "bloco": "EU",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "a triar; cobertura nacional pendente",
+      "descoberta": [
+        "https://n-lex.europa.eu/n-lex/",
+        "https://www.esma.europa.eu/"
+      ],
+      "proxima_evidencia": "autoridade nacional por atividade, legislação de transposição quando aplicável, procedimento e idioma"
+    },
+    {
+      "id": "SE",
+      "bloco": "EU",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "a triar; cobertura nacional pendente",
+      "descoberta": [
+        "https://n-lex.europa.eu/n-lex/",
+        "https://www.esma.europa.eu/"
+      ],
+      "proxima_evidencia": "autoridade nacional por atividade, legislação de transposição quando aplicável, procedimento e idioma"
+    },
+    {
+      "id": "AR",
+      "regiao": "América Latina",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "descoberta; validar séries e autoridades",
+      "portal_inicial": "https://www.argentina.gob.ar/cnv"
+    },
+    {
+      "id": "BO",
+      "regiao": "América Latina",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "descoberta; validar séries e autoridades",
+      "portal_inicial": "https://www.asfi.gob.bo/"
+    },
+    {
+      "id": "CL",
+      "regiao": "América Latina",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "descoberta; validar séries e autoridades",
+      "portal_inicial": "https://www.cmfchile.cl/"
+    },
+    {
+      "id": "CO",
+      "regiao": "América Latina",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "descoberta; validar séries e autoridades",
+      "portal_inicial": "https://www.superfinanciera.gov.co/"
+    },
+    {
+      "id": "CR",
+      "regiao": "América Latina",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "descoberta; validar séries e autoridades",
+      "portal_inicial": "https://www.sugeval.fi.cr/"
+    },
+    {
+      "id": "CU",
+      "regiao": "América Latina",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "descoberta; validar séries e autoridades",
+      "portal_inicial": "https://www.gacetaoficial.gob.cu/"
+    },
+    {
+      "id": "DO",
+      "regiao": "América Latina",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "descoberta; validar séries e autoridades",
+      "portal_inicial": "https://simv.gob.do/"
+    },
+    {
+      "id": "EC",
+      "regiao": "América Latina",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "descoberta; validar séries e autoridades",
+      "portal_inicial": "https://www.supercias.gob.ec/"
+    },
+    {
+      "id": "SV",
+      "regiao": "América Latina",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "descoberta; validar séries e autoridades",
+      "portal_inicial": "https://www.cnad.gob.sv/"
+    },
+    {
+      "id": "GT",
+      "regiao": "América Latina",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "descoberta; validar séries e autoridades",
+      "portal_inicial": "https://www.mineco.gob.gt/"
+    },
+    {
+      "id": "HT",
+      "regiao": "América Latina",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "descoberta; validar séries e autoridades",
+      "portal_inicial": "https://www.brh.ht/"
+    },
+    {
+      "id": "HN",
+      "regiao": "América Latina",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "descoberta; validar séries e autoridades",
+      "portal_inicial": "https://www.cnbs.gob.hn/"
+    },
+    {
+      "id": "MX",
+      "regiao": "América Latina",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "descoberta; validar séries e autoridades",
+      "portal_inicial": "https://www.gob.mx/cnbv"
+    },
+    {
+      "id": "NI",
+      "regiao": "América Latina",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "descoberta; validar séries e autoridades",
+      "portal_inicial": "https://www.siboif.gob.ni/"
+    },
+    {
+      "id": "PA",
+      "regiao": "América Latina",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "descoberta; validar séries e autoridades",
+      "portal_inicial": "https://supervalores.gob.pa/"
+    },
+    {
+      "id": "PY",
+      "regiao": "América Latina",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "descoberta; validar séries e autoridades",
+      "portal_inicial": "https://www.bcp.gov.py/"
+    },
+    {
+      "id": "PE",
+      "regiao": "América Latina",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "descoberta; validar séries e autoridades",
+      "portal_inicial": "https://www.smv.gob.pe/"
+    },
+    {
+      "id": "UY",
+      "regiao": "América Latina",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "descoberta; validar séries e autoridades",
+      "portal_inicial": "https://www.bcu.gub.uy/"
+    },
+    {
+      "id": "VE",
+      "regiao": "América Latina",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "descoberta; validar séries e autoridades",
+      "portal_inicial": "https://www.sunaval.gob.ve/"
+    },
+    {
+      "id": "IN",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "inventário preliminar",
+      "descoberta": [
+        "https://www.sebi.gov.in/",
+        "https://fiuindia.gov.in/",
+        "https://www.rbi.org.in/"
+      ]
+    },
+    {
+      "id": "CN",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "inventário preliminar",
+      "territorio": "China continental; avaliar Hong Kong e Macau separadamente se forem destinos comerciais",
+      "descoberta": [
+        "https://www.csrc.gov.cn/",
+        "https://www.pbc.gov.cn/"
+      ]
+    },
+    {
+      "id": "JP",
+      "escopo": "valores mobiliários e criptoativos; temas adjacentes somente quando condicionarem a atividade",
+      "estado": "inventário preliminar",
+      "descoberta": [
+        "https://www.fsa.go.jp/en/",
+        "https://laws.e-gov.go.jp/"
+      ]
+    }
+  ]
+}

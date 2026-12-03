@@ -1,0 +1,39 @@
+{
+  "entidade_operadora": null,
+  "produto": null,
+  "atividade": null,
+  "jurisdicao": null,
+  "data_do_fato": null,
+  "publico_e_investidores": null,
+  "oferta_ou_negociacao": null,
+  "fluxo_ordens_ativos_dinheiro": null,
+  "controle_de_chaves_e_limites": null,
+  "remuneracao": null,
+  "terceiros_e_contratos": [],
+  "autoridade_e_fundamento": [],
+  "evidencias": [
+    {
+      "ato": null,
+      "dispositivo": null,
+      "territorio": null,
+      "versao": null,
+      "data_efeitos": null,
+      "url_oficial": null,
+      "sha256": null,
+      "evidencia_produto": null
+    }
+  ],
+  "procedimento_oficial": {
+    "tipo": null,
+    "url_formulario": null,
+    "idioma": null,
+    "documentos": [],
+    "custos_e_prazos_verificados_em": null
+  },
+  "divergencias": [],
+  "decisao_juridica": {
+    "responsavel": null,
+    "status": "pendente",
+    "liberacao_por_atividade_e_territorio": null
+  }
+}
