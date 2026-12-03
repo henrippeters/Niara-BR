@@ -28,3 +28,10 @@ A fase brasileira abrange União, reguladores federais e decisões de alcance fe
 ## Critério de aceite
 
 Cada série declara a fonte, o período, o total oficial ou o método de enumeração, a cobertura de originais e anexos, as versões, as divergências e o que exige consulta direta ao emissor. A manutenção começa quando o passivo está resolvido ou justificado e o monitoramento de novidades foi exercitado. Um registro sem indicação de revogação exige exame dos dispositivos aplicáveis antes de concluir vigência em determinada data.
+
+## Ajuste de capacidade em 03/12/2026
+
+A partir do commit 98ce006a02831453e285c483209de4cecace3d167de0062da15246d56ec63f0a da RFB, cada janela de duas horas pode coletar dois lotes sequenciais de 300 tentativas. A estimativa anterior considera apenas um lote por janela. Acompanhar rendimento líquido e execução dos horários antes de assumir a capacidade nominal de 7.200 tentativas diárias.
+
+
+[Preparação pré-mainnet, matriz de evidências e edições fixadas](auditoria-pre-mainnet/README.md)

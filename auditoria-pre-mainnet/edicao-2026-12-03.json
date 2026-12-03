@@ -1,0 +1,196 @@
+{
+  "objetivo": "Edição de trabalho para testes de pesquisa. Cobertura e revisão legal parciais.",
+  "repositorios": [
+    {
+      "repositorio": "Teoria-do-Direito---BR",
+      "commit": "447761e741251ef8ee32f08b53c6dc7360bb06c6158574a8f0d445594eb83f3b",
+      "relatorios": [
+        "https://github.com/henrippeters/Teoria-do-Direito---BR/blob/447761e741251ef8ee32f08b53c6dc7360bb06c6158574a8f0d445594eb83f3b/acompanhamento/ultima-execucao.json",
+        "https://github.com/henrippeters/Teoria-do-Direito---BR/blob/447761e741251ef8ee32f08b53c6dc7360bb06c6158574a8f0d445594eb83f3b/acompanhamento/indice.json"
+      ],
+      "consulta": "2026-12-03",
+      "fontes": 1,
+      "conferidas": 1,
+      "pendencias": [],
+      "arquivos_coletados_fora_do_zip": 0
+    },
+    {
+      "repositorio": "Direito-Publico---BR",
+      "commit": "23e1e101fd16c62cde2338aa0667918c7f35e6460bfac781efb8c8a974e6ad0e",
+      "relatorios": [
+        "https://github.com/henrippeters/Direito-Publico---BR/blob/23e1e101fd16c62cde2338aa0667918c7f35e6460bfac781efb8c8a974e6ad0e/acompanhamento/ultima-execucao.json",
+        "https://github.com/henrippeters/Direito-Publico---BR/blob/23e1e101fd16c62cde2338aa0667918c7f35e6460bfac781efb8c8a974e6ad0e/acompanhamento/indice.json"
+      ],
+      "consulta": "2026-12-03",
+      "fontes": 13,
+      "conferidas": 13,
+      "pendencias": [],
+      "arquivos_coletados_fora_do_zip": 7
+    },
+    {
+      "repositorio": "Direito-Privado---BR",
+      "commit": "ce59c809529f570e978486386de33394b1535604dbe5f31672782bd32924b928",
+      "relatorios": [
+        "https://github.com/henrippeters/Direito-Privado---BR/blob/ce59c809529f570e978486386de33394b1535604dbe5f31672782bd32924b928/acompanhamento/ultima-execucao.json",
+        "https://github.com/henrippeters/Direito-Privado---BR/blob/ce59c809529f570e978486386de33394b1535604dbe5f31672782bd32924b928/acompanhamento/indice.json"
+      ],
+      "consulta": "2026-12-03",
+      "fontes": 7,
+      "conferidas": 7,
+      "pendencias": [],
+      "arquivos_coletados_fora_do_zip": 3
+    },
+    {
+      "repositorio": "Direitos-Especiais---BR",
+      "commit": "6a2bce14a1da06178ba60d3f4daf19e4e909da0db1842ce012e6ce12fdd8a75d",
+      "relatorios": [
+        "https://github.com/henrippeters/Direitos-Especiais---BR/blob/6a2bce14a1da06178ba60d3f4daf19e4e909da0db1842ce012e6ce12fdd8a75d/acompanhamento/ultima-execucao.json",
+        "https://github.com/henrippeters/Direitos-Especiais---BR/blob/6a2bce14a1da06178ba60d3f4daf19e4e909da0db1842ce012e6ce12fdd8a75d/acompanhamento/indice.json"
+      ],
+      "consulta": "2026-12-03",
+      "fontes": 4,
+      "conferidas": 4,
+      "pendencias": [],
+      "arquivos_coletados_fora_do_zip": 0
+    },
+    {
+      "repositorio": "Digital-Econ-mico---BR",
+      "commit": "a0da609b6d60591f7e4f81d3f3e1d3bfc2802f19e8d3a622df3798d2d5a7e3c5",
+      "relatorios": [
+        "https://github.com/henrippeters/Digital-Econ-mico---BR/blob/a0da609b6d60591f7e4f81d3f3e1d3bfc2802f19e8d3a622df3798d2d5a7e3c5/acompanhamento/ultima-execucao.json",
+        "https://github.com/henrippeters/Digital-Econ-mico---BR/blob/a0da609b6d60591f7e4f81d3f3e1d3bfc2802f19e8d3a622df3798d2d5a7e3c5/acompanhamento/indice.json"
+      ],
+      "consulta": "2026-12-03",
+      "fontes": 7,
+      "conferidas": 7,
+      "pendencias": [],
+      "arquivos_coletados_fora_do_zip": 3
+    },
+    {
+      "repositorio": "CF-EUA",
+      "commit": "e130058a531ae5a353e92a31da3f9b96035feaab74aa2565a80340687fdad63e",
+      "relatorios": [
+        "https://github.com/henrippeters/CF-EUA/blob/e130058a531ae5a353e92a31da3f9b96035feaab74aa2565a80340687fdad63e/acompanhamento/ultima-execucao.json",
+        "https://github.com/henrippeters/CF-EUA/blob/e130058a531ae5a353e92a31da3f9b96035feaab74aa2565a80340687fdad63e/acompanhamento/indice.json"
+      ],
+      "consulta": "2026-12-03",
+      "fontes": 3,
+      "conferidas": 3,
+      "pendencias": [],
+      "arquivos_coletados_fora_do_zip": 3
+    },
+    {
+      "repositorio": "FED-USA",
+      "commit": "e1889ad6559759d4b4b5c39f588bd479f1a920728b7f4bfe9f3bd0531b5cb033",
+      "relatorios": [
+        "https://github.com/henrippeters/FED-USA/blob/e1889ad6559759d4b4b5c39f588bd479f1a920728b7f4bfe9f3bd0531b5cb033/acompanhamento/ultima-execucao.json",
+        "https://github.com/henrippeters/FED-USA/blob/e1889ad6559759d4b4b5c39f588bd479f1a920728b7f4bfe9f3bd0531b5cb033/acompanhamento/indice.json"
+      ],
+      "consulta": "2026-12-03",
+      "fontes": 53,
+      "conferidas": 53,
+      "pendencias": [],
+      "arquivos_coletados_fora_do_zip": 51
+    },
+    {
+      "repositorio": "SEC-EUA",
+      "commit": "6d16e464e4488a6126ddf2a39f1338e78b7610032f685833d75b80dbf517dbaf",
+      "relatorios": [
+        "https://github.com/henrippeters/SEC-EUA/blob/6d16e464e4488a6126ddf2a39f1338e78b7610032f685833d75b80dbf517dbaf/acompanhamento/ultima-execucao.json",
+        "https://github.com/henrippeters/SEC-EUA/blob/6d16e464e4488a6126ddf2a39f1338e78b7610032f685833d75b80dbf517dbaf/acompanhamento/indice.json"
+      ],
+      "consulta": "2026-12-03",
+      "fontes": 8,
+      "conferidas": 8,
+      "pendencias": [],
+      "arquivos_coletados_fora_do_zip": 0
+    },
+    {
+      "repositorio": "BC-BR",
+      "commit": "b20d0f75e7db01125a8f9d7ef32e1e487758fd262575bcc4594694b38b6e7470",
+      "relatorios": [
+        "https://github.com/henrippeters/BC-BR/blob/b20d0f75e7db01125a8f9d7ef32e1e487758fd262575bcc4594694b38b6e7470/auditoria/resultado.json"
+      ],
+      "consulta": "2026-12-03",
+      "resultado": {
+        "consulta": "2026-12-03",
+        "total_indice": 61157,
+        "comparacoes_marcadores": 61154,
+        "marcadores_divergentes": 0,
+        "fichas_processadas": 7200,
+        "faltam_fichas": 53957,
+        "interrupcao_portal": null,
+        "resultados_redacao": {
+          "texto_coincidente": 7164,
+          "texto_divergente": 30,
+          "ocr_requer_revisao_visual": 6
+        }
+      }
+    },
+    {
+      "repositorio": "CVM-BR",
+      "commit": "1dc506039277a783f077efa6999f319237bf8d02965b7e7d398200f80a99899d",
+      "relatorios": [
+        "https://github.com/henrippeters/CVM-BR/blob/1dc506039277a783f077efa6999f319237bf8d02965b7e7d398200f80a99899d/auditoria/resultado.json"
+      ],
+      "consulta": "2026-12-03",
+      "resultado": {
+        "consulta": "2026-12-03",
+        "arquivos": 2612,
+        "arquivos_para_reparo": 0,
+        "fichas_indexadas": 2612,
+        "faltantes": 0,
+        "por_redacao": {
+          "texto_coincidente": 2567,
+          "ocr_requer_revisao_visual": 21,
+          "texto_divergente": 22,
+          "pendente": 2
+        },
+        "por_vigencia": {
+          "revogacao_indicada_na_ficha": 1162,
+          "sem_revogacao_expressa_identificada_na_ficha": 1450
+        },
+        "categorias": {
+          "resolucoes": {
+            "quantidade": 253
+          },
+          "instrucoes": {
+            "quantidade": 627
+          },
+          "deliberacoes": {
+            "quantidade": 908
+          },
+          "pareceres-orientacao": {
+            "quantidade": 41
+          },
+          "oficios-circulares": {
+            "quantidade": 605
+          },
+          "notas-explicativas": {
+            "quantidade": 77
+          },
+          "decisoesconjuntas": {
+            "quantidade": 34
+          },
+          "portarias": {
+            "quantidade": 65
+          },
+          "portaria_conjunta": {
+            "quantidade": 2
+          }
+        }
+      }
+    },
+    {
+      "repositorio": "RFB",
+      "commit": "8d0c31093c7b746bec502a50235ef51a7c68e9f7c51f11b120b973447c1b88ef",
+      "relatorios": [
+        "https://github.com/henrippeters/RFB/blob/8d0c31093c7b746bec502a50235ef51a7c68e9f7c51f11b120b973447c1b88ef/cobertura.json",
+        "https://github.com/henrippeters/RFB/blob/8d0c31093c7b746bec502a50235ef51a7c68e9f7c51f11b120b973447c1b88ef/coleta-textos.json"
+      ],
+      "consulta": "2026-12-03",
+      "registros": 116372,
+      "textos_com_hash": 916
+    }
+  ]
+}

@@ -9,3 +9,6 @@ O [catálogo](catalogo.json) identifica assuntos, documentos de partida e lacuna
 [Índice nacional](https://github.com/henrippeters/Niara-BR) · [Tabela acadêmica da CAPES](https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/avaliacao/instrumentos/documentos-de-apoio/tabela-de-areas-de-conhecimento-avaliacao)
 
 [Roadmap federal, prazos e critérios de conclusão](ROADMAP-FEDERAL.md). Estados e municípios ficam para uma fase futura.
+
+
+[Preparação pré-mainnet, matriz de evidências e edições fixadas](auditoria-pre-mainnet/README.md)
