@@ -10,7 +10,7 @@ WORKFLOWS = {
     "RFB": ("indice.yml", 6),
     **{repo: ("fontes.yml", 36) for repo in (
         "Teoria-do-Direito---BR", "Direito-Publico---BR", "Direito-Privado---BR",
-        "Direitos-Especiais---BR", "Digital-Econ-mico---BR", "CF-EUA", "FED-USA", "SEC-EUA")},
+        "Direitos-Especiais---BR", "Digital-Economic---BR", "CF-EUA", "FED-USA", "SEC-EUA")},
 }
 
 def last(repo, workflow, params):
