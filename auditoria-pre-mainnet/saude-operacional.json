@@ -1,0 +1,137 @@
+{
+  "consulta": "2026-12-03T14:07:14.709916+00:00",
+  "colecoes": [
+    {
+      "repositorio": "BC-BR",
+      "ultimo_sucesso_agendado": null,
+      "ultima_execucao": {
+        "event": "push",
+        "created_at": "2026-12-03T12:22:47Z",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/henrippeters/BC-BR/actions/runs/47105025958"
+      },
+      "situacao": "sem_disparo_agendado_com_sucesso"
+    },
+    {
+      "repositorio": "CVM-BR",
+      "ultimo_sucesso_agendado": null,
+      "ultima_execucao": {
+        "event": "push",
+        "created_at": "2026-12-03T12:22:48Z",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/henrippeters/CVM-BR/actions/runs/47105029299"
+      },
+      "situacao": "sem_disparo_agendado_com_sucesso"
+    },
+    {
+      "repositorio": "RFB",
+      "ultimo_sucesso_agendado": null,
+      "ultima_execucao": {
+        "event": "push",
+        "created_at": "2026-12-03T14:05:18Z",
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/henrippeters/RFB/actions/runs/47122696512"
+      },
+      "situacao": "sem_disparo_agendado_com_sucesso"
+    },
+    {
+      "repositorio": "Teoria-do-Direito---BR",
+      "ultimo_sucesso_agendado": null,
+      "ultima_execucao": {
+        "event": "push",
+        "created_at": "2026-12-03T14:03:08Z",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/henrippeters/Teoria-do-Direito---BR/actions/runs/47122293035"
+      },
+      "situacao": "sem_disparo_agendado_com_sucesso"
+    },
+    {
+      "repositorio": "Direito-Publico---BR",
+      "ultimo_sucesso_agendado": null,
+      "ultima_execucao": {
+        "event": "push",
+        "created_at": "2026-12-03T14:03:10Z",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/henrippeters/Direito-Publico---BR/actions/runs/47122299043"
+      },
+      "situacao": "sem_disparo_agendado_com_sucesso"
+    },
+    {
+      "repositorio": "Direito-Privado---BR",
+      "ultimo_sucesso_agendado": null,
+      "ultima_execucao": {
+        "event": "push",
+        "created_at": "2026-12-03T14:03:17Z",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/henrippeters/Direito-Privado---BR/actions/runs/47122323327"
+      },
+      "situacao": "sem_disparo_agendado_com_sucesso"
+    },
+    {
+      "repositorio": "Direitos-Especiais---BR",
+      "ultimo_sucesso_agendado": null,
+      "ultima_execucao": {
+        "event": "push",
+        "created_at": "2026-12-03T14:03:11Z",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/henrippeters/Direitos-Especiais---BR/actions/runs/47122301800"
+      },
+      "situacao": "sem_disparo_agendado_com_sucesso"
+    },
+    {
+      "repositorio": "Digital-Econ-mico---BR",
+      "ultimo_sucesso_agendado": null,
+      "ultima_execucao": {
+        "event": "push",
+        "created_at": "2026-12-03T14:03:08Z",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/henrippeters/Digital-Econ-mico---BR/actions/runs/47122293566"
+      },
+      "situacao": "sem_disparo_agendado_com_sucesso"
+    },
+    {
+      "repositorio": "CF-EUA",
+      "ultimo_sucesso_agendado": null,
+      "ultima_execucao": {
+        "event": "push",
+        "created_at": "2026-12-03T14:03:14Z",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/henrippeters/CF-EUA/actions/runs/47122314187"
+      },
+      "situacao": "sem_disparo_agendado_com_sucesso"
+    },
+    {
+      "repositorio": "FED-USA",
+      "ultimo_sucesso_agendado": null,
+      "ultima_execucao": {
+        "event": "push",
+        "created_at": "2026-12-03T14:03:16Z",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/henrippeters/FED-USA/actions/runs/47122319246"
+      },
+      "situacao": "sem_disparo_agendado_com_sucesso"
+    },
+    {
+      "repositorio": "SEC-EUA",
+      "ultimo_sucesso_agendado": null,
+      "ultima_execucao": {
+        "event": "push",
+        "created_at": "2026-12-03T14:03:13Z",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/henrippeters/SEC-EUA/actions/runs/47122310734"
+      },
+      "situacao": "sem_disparo_agendado_com_sucesso"
+    }
+  ]
+}
