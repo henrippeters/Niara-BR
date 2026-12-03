@@ -1,0 +1,28 @@
+name: Verificar horários reais dos acervos
+on:
+  workflow_dispatch:
+  push:
+    paths: ['coleta/saude.py', '.github/workflows/saude.yml']
+  schedule:
+    - cron: '39 14 * * *'
+permissions:
+  contents: write
+concurrency: saude-dos-acervos
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Abrir catálogo e verificar as execuções públicas
+        run: |
+          gh auth setup-git
+          git clone --depth 1 --branch main "https://github.com/$GITHUB_REPOSITORY.git" .
+          python3 coleta/saude.py
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add auditoria-pre-mainnet/saude-operacional.json
+          git commit -m "Registrar horários efetivos das coletas documentais"
+          git pull --rebase origin main
+          git push origin HEAD:main
