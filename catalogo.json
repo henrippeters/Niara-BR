@@ -1,0 +1,2787 @@
+{
+  "jurisdicao": "BR",
+  "data": "2026-12-03",
+  "taxonomia_academica": [
+    {
+      "repositorio": "Teoria-do-Direito---BR",
+      "subarea": "Teoria do Direito",
+      "codigo": "6.01.01.00-8",
+      "especialidades": [
+        {
+          "nome": "Teoria Geral do Direito",
+          "codigo": "6.01.01.01-6"
+        },
+        {
+          "nome": "Teoria Geral do Processo",
+          "codigo": "6.01.01.02-4"
+        },
+        {
+          "nome": "Teoria do Estado",
+          "codigo": "6.01.01.03-2"
+        },
+        {
+          "nome": "História do Direito",
+          "codigo": "6.01.01.04-0"
+        },
+        {
+          "nome": "Filosofia do Direito",
+          "codigo": "6.01.01.05-9"
+        },
+        {
+          "nome": "Lógica Jurídica",
+          "codigo": "6.01.01.06-7"
+        },
+        {
+          "nome": "Sociologia Jurídica",
+          "codigo": "6.01.01.07-5"
+        },
+        {
+          "nome": "Antropologia Jurídica",
+          "codigo": "6.01.01.08-3"
+        }
+      ]
+    },
+    {
+      "repositorio": "Direito-Publico---BR",
+      "subarea": "Direito Público",
+      "codigo": "6.01.02.00-4",
+      "especialidades": [
+        {
+          "nome": "Direito Tributário",
+          "codigo": "6.01.02.01-2"
+        },
+        {
+          "nome": "Direito Penal",
+          "codigo": "6.01.02.02-0"
+        },
+        {
+          "nome": "Direito Processual Penal",
+          "codigo": "6.01.02.03-9"
+        },
+        {
+          "nome": "Direito Processual Civil",
+          "codigo": "6.01.02.04-7"
+        },
+        {
+          "nome": "Direito Constitucional",
+          "codigo": "6.01.02.05-5"
+        },
+        {
+          "nome": "Direito Administrativo",
+          "codigo": "6.01.02.06-3"
+        },
+        {
+          "nome": "Direito Internacional Público",
+          "codigo": "6.01.02.07-1"
+        }
+      ]
+    },
+    {
+      "repositorio": "Direito-Privado---BR",
+      "subarea": "Direito Privado",
+      "codigo": "6.01.03.00-0",
+      "especialidades": [
+        {
+          "nome": "Direito Civil",
+          "codigo": "6.01.03.01-9"
+        },
+        {
+          "nome": "Direito Comercial",
+          "codigo": "6.01.03.02-7"
+        },
+        {
+          "nome": "Direito do Trabalho",
+          "codigo": "6.01.03.03-5"
+        },
+        {
+          "nome": "Direito Internacional Privado",
+          "codigo": "6.01.03.04-3"
+        }
+      ]
+    },
+    {
+      "repositorio": "Direitos-Especiais---BR",
+      "subarea": "Direitos Especiais",
+      "codigo": "6.01.04.00-7",
+      "especialidades": []
+    }
+  ],
+  "grande_area": "6.00.00.00-7 — Ciências Sociais Aplicadas",
+  "area": "6.01.00.00-1 — Direito",
+  "nota_metodologica": "Os destinos por assunto são escolhas editoriais. A tabela lista 19 especialidades; em Direitos Especiais não há especialidades de quarto nível listadas. Para submissões acadêmicas, verificar as regras do formulário específico.",
+  "fonte_da_tabela": "https://institucional.ufrrj.br/corin/files/2023/05/Tabela-Completa-das-Areas-CAPES.pdf#page=19",
+  "assuntos": [
+    {
+      "capitulo": "Direito Constitucional",
+      "grupo": null,
+      "assunto": "Teoria Geral da Constituição",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Constitucional",
+      "grupo": null,
+      "assunto": "Direito Constitucional Comparado",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Constitucional",
+      "grupo": null,
+      "assunto": "Direito Constitucional Estadual",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Constitucional",
+      "grupo": null,
+      "assunto": "Direito Constitucional Municipal",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Constitucional",
+      "grupo": null,
+      "assunto": "Controle de Constitucionalidade",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Constitucional",
+      "grupo": null,
+      "assunto": "Direitos e Garantias Fundamentais",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Constitucional",
+      "grupo": null,
+      "assunto": "Direito Constitucional Econômico",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Constitucional",
+      "grupo": null,
+      "assunto": "Direito Constitucional Tributário",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Constitucional",
+      "grupo": null,
+      "assunto": "Direito Constitucional Penal",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Constitucional",
+      "grupo": null,
+      "assunto": "Direito Constitucional Processual",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Constitucional",
+      "grupo": null,
+      "assunto": "Organização dos Poderes e do Estado",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Constitucional",
+      "grupo": null,
+      "assunto": "Processo Legislativo",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Constitucional",
+      "grupo": null,
+      "assunto": "Direito Parlamentar",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Constitucional",
+      "grupo": null,
+      "assunto": "Direito Eleitoral Constitucional",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Constitucional",
+      "grupo": null,
+      "assunto": "Direito Constitucional Internacional",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Teoria Geral do Direito Administrativo",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Regime Jurídico Administrativo",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Organização Administrativa (Administração Direta e Indireta)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Atos Administrativos",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Processo Administrativo Disciplinar (PAD)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Processo Administrativo Fiscal",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Licitações e Contratos Administrativos",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Parcerias Público-Privadas (PPP) e Concessões",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Direito Administrativo Sancionador",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Improbidade Administrativa",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Direito dos Servidores Públicos (Estatutário)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Bens Públicos e Desapropriação",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Intervenção do Estado na Propriedade",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Intervenção do Estado no Domínio Econômico",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Direito Regulatório (Agências Reguladoras)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Direito Administrativo Militar",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Direito Administrativo Ambiental",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Direito Administrativo Urbanístico",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Controle da Administração Pública (Tribunais de Contas)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Terceiro Setor e Parcerias Sociais",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Parte Geral",
+      "assunto": "Direito das Pessoas (Naturais e Jurídicas)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Parte Geral",
+      "assunto": "Direitos da Personalidade",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Parte Geral",
+      "assunto": "Direito dos Bens",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Parte Geral",
+      "assunto": "Fatos, Atos e Negócios Jurídicos",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Parte Geral",
+      "assunto": "Prescrição e Decadência",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito das Obrigações",
+      "assunto": "Modalidades das Obrigações",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito das Obrigações",
+      "assunto": "Transmissão das Obrigações",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito das Obrigações",
+      "assunto": "Adimplemento e Extinção das Obrigações",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito das Obrigações",
+      "assunto": "Inadimplemento das Obrigações",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito dos Contratos",
+      "assunto": "Teoria Geral dos Contratos",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito dos Contratos",
+      "assunto": "Contratos Típicos (Compra e Venda, Locação, Empreitada, etc.)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito dos Contratos",
+      "assunto": "Contratos Atípicos e Coligados",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito dos Contratos",
+      "assunto": "Contratos Bancários e Financeiros",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito dos Contratos",
+      "assunto": "Contratos de Seguro",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito dos Contratos",
+      "assunto": "Contratos Eletrônicos",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Responsabilidade Civil",
+      "assunto": "Responsabilidade Civil Contratual",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Responsabilidade Civil",
+      "assunto": "Responsabilidade Civil Extracontratual (Aquiliana)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Responsabilidade Civil",
+      "assunto": "Responsabilidade Civil Objetiva e Subjetiva",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Responsabilidade Civil",
+      "assunto": "Responsabilidade Civil Médica e Hospitalar",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Responsabilidade Civil",
+      "assunto": "Responsabilidade Civil no Transporte",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Responsabilidade Civil",
+      "assunto": "Responsabilidade Civil por Dano Moral, Material e Estético",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Responsabilidade Civil",
+      "assunto": "Responsabilidade Civil Ambiental",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Responsabilidade Civil",
+      "assunto": "Responsabilidade Civil Digital",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito das Coisas (Direitos Reais)",
+      "assunto": "Posse",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito das Coisas (Direitos Reais)",
+      "assunto": "Propriedade",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito das Coisas (Direitos Reais)",
+      "assunto": "Condomínio Edilício e Geral",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito das Coisas (Direitos Reais)",
+      "assunto": "Multipropriedade Imobiliária",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito das Coisas (Direitos Reais)",
+      "assunto": "Direitos Reais sobre Coisa Alheia (Superfície, Servidões, Usufruto, Uso, Habitação)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito das Coisas (Direitos Reais)",
+      "assunto": "Direitos Reais de Garantia (Penhor, Hipoteca, Anticrese, Alienação Fiduciária)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito das Coisas (Direitos Reais)",
+      "assunto": "Direito de Vizinhança",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito de Família",
+      "assunto": "Casamento e Regime de Bens",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito de Família",
+      "assunto": "União Estável e Concubinato",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito de Família",
+      "assunto": "Divórcio e Dissolução de União Estável",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito de Família",
+      "assunto": "Filiação, Adoção e Poder Familiar",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito de Família",
+      "assunto": "Guarda e Convivência Familiar",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito de Família",
+      "assunto": "Alimentos (Pensão Alimentícia)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito de Família",
+      "assunto": "Tutela, Curatela e Tomada de Decisão Apoiada",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito de Família",
+      "assunto": "Direito das Famílias Contemporâneas (Multiparentalidade, Famílias Homoafetivas, Coparentalidade)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito de Família",
+      "assunto": "Alienação Parental",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito de Família",
+      "assunto": "Planejamento Matrimonial e Pactos Antenupciais",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito das Sucessões",
+      "assunto": "Sucessão Legítima",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito das Sucessões",
+      "assunto": "Sucessão Testamentária",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito das Sucessões",
+      "assunto": "Inventário e Partilha (Judicial e Extrajudicial)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito das Sucessões",
+      "assunto": "Planejamento Sucessório e Holdings Familiares",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito das Sucessões",
+      "assunto": "Deserdação e Indignidade",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Teoria Geral do Processo",
+      "repositorio": "Teoria-do-Direito---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Jurisdição e Competência",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Ação e Processo",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Sujeitos do Processo e Litisconsórcio",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Intervenção de Terceiros",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Atos Processuais e Nulidades",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Tutelas Provisórias (Urgência e Evidência)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Processo de Conhecimento e Procedimento Comum",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Provas no Processo Civil",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Sentença e Coisa Julgada",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Cumprimento de Sentença",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Processo de Execução",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Processos nos Tribunais e Meios de Impugnação (Recursos)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Precedentes Judiciais",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Ações Constitucionais Cíveis (Mandado de Segurança, Habeas Data, Ação Popular, Ação Civil Pública)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Procedimentos Especiais de Jurisdição Contenciosa",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Procedimentos Especiais de Jurisdição Voluntária",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Juizados Especiais Cíveis e da Fazenda Pública",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Direito Processual Coletivo",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Direito Processual Estrutural",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Geral",
+      "assunto": "Teoria da Norma Penal",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Geral",
+      "assunto": "Teoria Geral do Crime (Fato Típico, Ilicitude, Culpabilidade)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Geral",
+      "assunto": "Concurso de Pessoas",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Geral",
+      "assunto": "Concurso de Crimes",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Geral",
+      "assunto": "Teoria Geral da Pena (Dosimetria, Regimes, Medidas de Segurança)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Geral",
+      "assunto": "Extinção da Punibilidade",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Crimes contra a Pessoa",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Crimes contra o Patrimônio",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Crimes contra a Dignidade Sexual",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Crimes contra a Administração Pública",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Crimes contra a Fé Pública",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Crimes contra a Ordem Tributária",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Crimes contra o Sistema Financeiro Nacional (Colarinho Branco)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Crimes contra a Ordem Econômica e Relações de Consumo",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Crimes Falimentares",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Crimes Eleitorais",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Crimes Ambientais",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Crimes de Trânsito",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Crimes Cibernéticos (Informáticos)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Crimes Hediondos",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Lei de Drogas",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Lavagem de Capitais (Branqueamento de Dinheiro)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Organizações Criminosas",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Violência Doméstica e Familiar contra a Mulher (Lei Maria da Penha)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Crimes de Responsabilidade",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Direito Penal Empresarial (Compliance Criminal)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Direito Penal Médico",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Direito Penal Militar",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Direito Penal Internacional",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Execução Penal",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Criminologia",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Política Criminal",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Vitimologia",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Sistemas Processuais Penais",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Investigação Criminal e Inquérito Policial",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Ação Penal",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Jurisdição e Competência Penal",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Questões e Processos Incidentes",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Teoria Geral da Prova Penal e Cadeia de Custódia",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Medidas Cautelares Pessoais (Prisões e Liberdade Provisória)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Medidas Assecuratórias (Sequestro, Hipoteca Legal, Arresto)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Procedimento Comum (Ordinário, Sumário, Sumaríssimo)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Procedimento do Tribunal do Júri",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Procedimentos Especiais Penais",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Juizados Especiais Criminais",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Acordo de Não Persecução Penal (ANPP) e Colaboração Premiada",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Nulidades no Processo Penal",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Recursos Criminais e Ações Autônomas de Impugnação (Habeas Corpus, Revisão Criminal)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Direito Processual Penal Militar",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Cooperação Jurídica Internacional em Matéria Penal",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Teoria Geral do Direito do Trabalho",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Relação de Trabalho e Relação de Emprego",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Contrato Individual de Trabalho",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Terceirização e Trabalho Temporário",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Trabalho Intermitente e Teletrabalho (Home Office)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Jornada de Trabalho, Intervalos e Descansos",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Remuneração, Salário e Equiparação Salarial",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Alteração, Suspensão e Interrupção do Contrato de Trabalho",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Extinção do Contrato de Trabalho e Verbas Rescisórias",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Estabilidade e Garantias Provisórias de Emprego",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Fundo de Garantia do Tempo de Serviço (FGTS)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Segurança e Medicina do Trabalho (Insalubridade, Periculosidade, Acidente de Trabalho)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Trabalho da Mulher, do Menor e do Aprendiz",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Trabalho Rural e Trabalho Doméstico",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Trabalho Portuário e Marítimo",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Trabalho Desportivo e Artístico",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Direito Coletivo do Trabalho (Sindicatos, Negociação Coletiva, Greve)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Direito Internacional do Trabalho (OIT)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Compliance Trabalhista",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Processual do Trabalho",
+      "grupo": null,
+      "assunto": "Organização da Justiça do Trabalho",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Processual do Trabalho",
+      "grupo": null,
+      "assunto": "Competência da Justiça do Trabalho",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Processual do Trabalho",
+      "grupo": null,
+      "assunto": "Atos, Termos e Prazos Processuais Trabalhistas",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Processual do Trabalho",
+      "grupo": null,
+      "assunto": "Dissídios Individuais (Ritos Ordinário, Sumário e Sumaríssimo)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Processual do Trabalho",
+      "grupo": null,
+      "assunto": "Provas no Processo do Trabalho",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Processual do Trabalho",
+      "grupo": null,
+      "assunto": "Recursos Trabalhistas",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Processual do Trabalho",
+      "grupo": null,
+      "assunto": "Execução Trabalhista",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Processual do Trabalho",
+      "grupo": null,
+      "assunto": "Dissídios Coletivos",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Processual do Trabalho",
+      "grupo": null,
+      "assunto": "Ações Especiais Trabalhistas (Inquérito para Apuração de Falta Grave, Ação de Consignação em Pagamento)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Sistema Tributário Nacional",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Limitações Constitucionais ao Poder de Tributar (Imunidades e Princípios)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Competência Tributária",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Obrigação Tributária",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Crédito Tributário (Lançamento, Suspensão, Extinção, Exclusão)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Garantias e Privilégios do Crédito Tributário",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Administração Tributária (Fiscalização, Dívida Ativa, Certidões)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Tributação federal (IRPF, IRPJ, IPI, IOF, II, IE, ITR e CBS); IBS de competência compartilhada dos estados, municípios e DF",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Impostos Estaduais (ICMS, IPVA, ITCMD)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Impostos Municipais (ISS, IPTU, ITBI)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Taxas e Contribuições de Melhoria",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Contribuições Especiais (Sociais, CIDE, Corporativas)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Empréstimos Compulsórios",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Planejamento Tributário (Elisão Fiscal)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Direito Tributário Internacional (Preços de Transferência, Bitributação, Paraísos Fiscais)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Direito Tributário Aduaneiro",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Contencioso Administrativo Tributário",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Processo Judicial Tributário (Execução Fiscal, Ação Anulatória, Mandado de Segurança Tributário)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Financeiro",
+      "assunto": "Atividade Financeira do Estado",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Financeiro",
+      "assunto": "Orçamento Público (PPA, LDO, LOA)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Financeiro",
+      "assunto": "Receita Pública",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Financeiro",
+      "assunto": "Despesa Pública e Precatórios",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Financeiro",
+      "assunto": "Crédito Público e Dívida Pública",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Financeiro",
+      "assunto": "Lei de Responsabilidade Fiscal (LRF)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Financeiro",
+      "assunto": "Fiscalização Financeira e Orçamentária",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": null,
+      "assunto": "Teoria Geral da Empresa e do Empresário",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": null,
+      "assunto": "Registro Público de Empresas Mercantis",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": null,
+      "assunto": "Estabelecimento Empresarial e Ponto Comercial",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": null,
+      "assunto": "Nome Empresarial",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Societário",
+      "assunto": "Sociedades Não Personificadas (Em Comum, Em Conta de Participação)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Societário",
+      "assunto": "Sociedades Personificadas (Simples, Limitada, Anônima - S/A, Comandita, Nome Coletivo)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Societário",
+      "assunto": "Governança Corporativa",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Societário",
+      "assunto": "Acordo de Sócios e Acionistas",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Societário",
+      "assunto": "Operações Societárias (Fusões, Aquisições - M&A, Cisões, Incorporações)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Societário",
+      "assunto": "Dissolução e Liquidação de Sociedades",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Societário",
+      "assunto": "Startups e Venture Capital",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Títulos de Crédito",
+      "assunto": "Teoria Geral dos Títulos de Crédito",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Títulos de Crédito",
+      "assunto": "Letra de Câmbio, Nota Promissória, Cheque e Duplicata",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Títulos de Crédito",
+      "assunto": "Títulos de Crédito Eletrônicos e Atípicos",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Títulos de Crédito",
+      "assunto": "Títulos do Agronegócio e Imobiliários",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Falimentar e Recuperacional",
+      "assunto": "Recuperação Judicial",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Falimentar e Recuperacional",
+      "assunto": "Recuperação Extrajudicial",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Falimentar e Recuperacional",
+      "assunto": "Falência",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito da Propriedade Intelectual",
+      "assunto": "Propriedade Industrial (Patentes, Marcas, Desenhos Industriais, Indicações Geográficas)",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito da Propriedade Intelectual",
+      "assunto": "Direito Autoral (Direitos de Autor e Conexos)",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito da Propriedade Intelectual",
+      "assunto": "Proteção de Software e Topografia de Circuitos Integrados",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito da Propriedade Intelectual",
+      "assunto": "Cultivares",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito da Propriedade Intelectual",
+      "assunto": "Segredo Industrial e Concorrência Desleal",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito da Propriedade Intelectual",
+      "assunto": "Transferência de Tecnologia e Franquias (Franchising)",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Concorrencial (Antitruste)",
+      "assunto": "Controle de Estruturas (Atos de Concentração)",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Concorrencial (Antitruste)",
+      "assunto": "Repressão a Infrações à Ordem Econômica (Cartéis, Abuso de Posição Dominante)",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Bancário e Mercado de Capitais",
+      "assunto": "Sistema Financeiro Nacional",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Bancário e Mercado de Capitais",
+      "assunto": "Operações Bancárias e de Crédito",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Bancário e Mercado de Capitais",
+      "assunto": "Valores Mobiliários e Regulação da CVM",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Bancário e Mercado de Capitais",
+      "assunto": "Fundos de Investimento",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Bancário e Mercado de Capitais",
+      "assunto": "Fintechs e Meios de Pagamento",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Securitário",
+      "assunto": "Contratos de Seguro e Resseguro",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Securitário",
+      "assunto": "Previdência Complementar Privada",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Securitário",
+      "assunto": "Capitalização",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Marítimo, Aeronáutico e Portuário",
+      "assunto": "Direito Marítimo e da Navegação",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Marítimo, Aeronáutico e Portuário",
+      "assunto": "Direito Portuário",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Marítimo, Aeronáutico e Portuário",
+      "assunto": "Direito Aeronáutico",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Marítimo, Aeronáutico e Portuário",
+      "assunto": "Comércio Exterior e Transporte Multimodal",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Consumidor",
+      "grupo": null,
+      "assunto": "Relação Jurídica de Consumo (Consumidor, Fornecedor, Produto, Serviço)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito do Consumidor",
+      "grupo": null,
+      "assunto": "Direitos Básicos do Consumidor",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito do Consumidor",
+      "grupo": null,
+      "assunto": "Responsabilidade pelo Fato do Produto e do Serviço (Acidente de Consumo)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito do Consumidor",
+      "grupo": null,
+      "assunto": "Responsabilidade pelo Vício do Produto e do Serviço",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito do Consumidor",
+      "grupo": null,
+      "assunto": "Práticas Comerciais (Oferta, Publicidade, Práticas Abusivas, Cobrança de Dívidas, Bancos de Dados)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito do Consumidor",
+      "grupo": null,
+      "assunto": "Proteção Contratual (Cláusulas Abusivas, Contratos de Adesão)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito do Consumidor",
+      "grupo": null,
+      "assunto": "Superendividamento",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito do Consumidor",
+      "grupo": null,
+      "assunto": "Sanções Administrativas e Infrações Penais de Consumo",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito do Consumidor",
+      "grupo": null,
+      "assunto": "Defesa do Consumidor em Juízo (Ações Individuais e Coletivas)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito do Consumidor",
+      "grupo": null,
+      "assunto": "Comércio Eletrônico e Consumo Digital",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Previdenciário (Seguridade Social)",
+      "grupo": null,
+      "assunto": "Teoria Geral da Seguridade Social",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Previdenciário (Seguridade Social)",
+      "grupo": null,
+      "assunto": "Assistência Social (LOAS/BPC)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Previdenciário (Seguridade Social)",
+      "grupo": null,
+      "assunto": "Saúde Pública (SUS)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Previdenciário (Seguridade Social)",
+      "grupo": null,
+      "assunto": "Custeio da Previdência Social",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Previdenciário (Seguridade Social)",
+      "grupo": null,
+      "assunto": "Regime Geral de Previdência Social (RGPS/INSS)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Previdenciário (Seguridade Social)",
+      "grupo": null,
+      "assunto": "Regimes Próprios de Previdência Social (RPPS - Servidores Públicos)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Previdenciário (Seguridade Social)",
+      "grupo": null,
+      "assunto": "Regime de Previdência Complementar (Aberta e Fechada)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Previdenciário (Seguridade Social)",
+      "grupo": null,
+      "assunto": "Benefícios Previdenciários (Aposentadorias, Pensões, Auxílios, Salário-Maternidade)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Previdenciário (Seguridade Social)",
+      "grupo": null,
+      "assunto": "Serviços Previdenciários (Reabilitação Profissional, Serviço Social)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Previdenciário (Seguridade Social)",
+      "grupo": null,
+      "assunto": "Acidente do Trabalho e Doenças Ocupacionais Previdenciárias",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Previdenciário (Seguridade Social)",
+      "grupo": null,
+      "assunto": "Planejamento Previdenciário",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Previdenciário (Seguridade Social)",
+      "grupo": null,
+      "assunto": "Direito Previdenciário Internacional",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Previdenciário (Seguridade Social)",
+      "grupo": null,
+      "assunto": "Processo Administrativo Previdenciário",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Previdenciário (Seguridade Social)",
+      "grupo": null,
+      "assunto": "Processo Judicial Previdenciário",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Ambiental",
+      "assunto": "Princípios e Política Nacional do Meio Ambiente",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Ambiental",
+      "assunto": "Licenciamento Ambiental e Estudos de Impacto (EIA/RIMA)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Ambiental",
+      "assunto": "Unidades de conservação, áreas de preservação permanente (APP) e reserva legal",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Ambiental",
+      "assunto": "Recursos Hídricos (Direito das Águas)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Ambiental",
+      "assunto": "Direito Florestal",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Ambiental",
+      "assunto": "Biodiversidade e Biossegurança",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Ambiental",
+      "assunto": "Mudanças Climáticas e Mercado de Carbono",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Ambiental",
+      "assunto": "Direito Minerário Ambiental",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Ambiental",
+      "assunto": "Direito Energético e Transição Energética",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Ambiental",
+      "assunto": "Direito dos Resíduos Sólidos",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Ambiental",
+      "assunto": "Responsabilidade Civil, Administrativa e Penal Ambiental",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Urbanístico",
+      "assunto": "Política Urbana e Estatuto da Cidade",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Urbanístico",
+      "assunto": "Plano Diretor e Zoneamento",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Urbanístico",
+      "assunto": "Parcelamento do Solo Urbano (Loteamento e Desmembramento)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Urbanístico",
+      "assunto": "Regularização Fundiária Urbana (REURB)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Urbanístico",
+      "assunto": "Mobilidade Urbana e Saneamento Básico",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Urbanístico",
+      "assunto": "Patrimônio Histórico, Cultural e Paisagístico",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Agrário e do Agronegócio",
+      "grupo": null,
+      "assunto": "Propriedade Rural e Função Social da Terra",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Agrário e do Agronegócio",
+      "grupo": null,
+      "assunto": "Reforma Agrária e Desapropriação Rural",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Agrário e do Agronegócio",
+      "grupo": null,
+      "assunto": "Posse Agrária e Usucapião Especial Rural",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Agrário e do Agronegócio",
+      "grupo": null,
+      "assunto": "Contratos Agrários (Arrendamento e Parceria Rural)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Agrário e do Agronegócio",
+      "grupo": null,
+      "assunto": "Crédito Rural e Seguro Agrícola",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Agrário e do Agronegócio",
+      "grupo": null,
+      "assunto": "Direito Cooperativo Agrário",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Agrário e do Agronegócio",
+      "grupo": null,
+      "assunto": "Regularização Fundiária Rural e Cadastro Ambiental Rural (CAR)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Agrário e do Agronegócio",
+      "grupo": null,
+      "assunto": "Cadeias Produtivas do Agronegócio e Títulos do Agro (CPR, CRA, LCA)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Agrário e do Agronegócio",
+      "grupo": null,
+      "assunto": "Direito Sanitário e Fitossanitário",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Imobiliário e Notarial/Registral",
+      "grupo": "Direito Imobiliário",
+      "assunto": "Negócios Jurídicos Imobiliários (Compra e Venda, Permuta, Doação)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Imobiliário e Notarial/Registral",
+      "grupo": "Direito Imobiliário",
+      "assunto": "Incorporação Imobiliária e Patrimônio de Afetação",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Imobiliário e Notarial/Registral",
+      "grupo": "Direito Imobiliário",
+      "assunto": "Loteamentos Urbanos e Rurais",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Imobiliário e Notarial/Registral",
+      "grupo": "Direito Imobiliário",
+      "assunto": "Locação de Imóveis Urbanos (Lei do Inquilinato)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Imobiliário e Notarial/Registral",
+      "grupo": "Direito Imobiliário",
+      "assunto": "Condomínios Horizontais, Verticais e Associações de Moradores",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Imobiliário e Notarial/Registral",
+      "grupo": "Direito Imobiliário",
+      "assunto": "Usucapião Judicial e Extrajudicial",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Imobiliário e Notarial/Registral",
+      "grupo": "Direito Imobiliário",
+      "assunto": "Due Diligence Imobiliária",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Imobiliário e Notarial/Registral",
+      "grupo": "Direito Imobiliário",
+      "assunto": "Fundos de Investimento Imobiliário (FII)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Imobiliário e Notarial/Registral",
+      "grupo": "Direito Notarial e Registral",
+      "assunto": "Registro Civil das Pessoas Naturais (RCPN)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Imobiliário e Notarial/Registral",
+      "grupo": "Direito Notarial e Registral",
+      "assunto": "Registro Civil das Pessoas Jurídicas (RCPJ)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Imobiliário e Notarial/Registral",
+      "grupo": "Direito Notarial e Registral",
+      "assunto": "Registro de Títulos e Documentos (RTD)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Imobiliário e Notarial/Registral",
+      "grupo": "Direito Notarial e Registral",
+      "assunto": "Registro de Imóveis (RI)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Imobiliário e Notarial/Registral",
+      "grupo": "Direito Notarial e Registral",
+      "assunto": "Tabelionato de Notas",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Imobiliário e Notarial/Registral",
+      "grupo": "Direito Notarial e Registral",
+      "assunto": "Tabelionato de Protesto de Títulos",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Imobiliário e Notarial/Registral",
+      "grupo": "Direito Notarial e Registral",
+      "assunto": "Registro de Contratos Marítimos",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Público",
+      "assunto": "Sujeitos de Direito Internacional (Estados, Organizações Internacionais)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Público",
+      "assunto": "Fontes do Direito Internacional (Tratados, Costumes, Princípios)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Público",
+      "assunto": "Direito dos Tratados",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Público",
+      "assunto": "Direito Diplomático e Consular",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Público",
+      "assunto": "Direito Internacional dos Direitos Humanos",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Público",
+      "assunto": "Direito Internacional Humanitário (Direito da Guerra)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Público",
+      "assunto": "Direito Penal Internacional e Tribunais Internacionais",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Público",
+      "assunto": "Direito Internacional do Mar",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Público",
+      "assunto": "Direito Internacional do Espaço (Direito Espacial)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Público",
+      "assunto": "Direito Internacional Ambiental",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Público",
+      "assunto": "Direito Internacional Econômico e do Comércio (OMC)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Público",
+      "assunto": "Direito da Integração e Comunitário (União Europeia, Mercosul)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Público",
+      "assunto": "Solução Pacífica de Controvérsias Internacionais",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Público",
+      "assunto": "Direito Migratório e dos Refugiados",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Privado",
+      "assunto": "Conflito de Leis no Espaço",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Privado",
+      "assunto": "Nacionalidade e Condição Jurídica do Estrangeiro",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Privado",
+      "assunto": "Cooperação Jurídica Internacional (Cartas Rogatórias, Auxílio Direto)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Privado",
+      "assunto": "Homologação de Decisões Estrangeiras",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Privado",
+      "assunto": "Contratos Internacionais e Lex Mercatoria",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Privado",
+      "assunto": "Arbitragem Comercial Internacional",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Privado",
+      "assunto": "Direito Internacional de Família e Sucessões (Sequestro Internacional de Crianças)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Digital, Tecnologia e Inovação",
+      "grupo": null,
+      "assunto": "Marco Civil da Internet e Governança da Rede",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Digital, Tecnologia e Inovação",
+      "grupo": null,
+      "assunto": "Proteção de Dados Pessoais e Privacidade (LGPD, GDPR)",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Digital, Tecnologia e Inovação",
+      "grupo": null,
+      "assunto": "Segurança Cibernética e Resposta a Incidentes",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Digital, Tecnologia e Inovação",
+      "grupo": null,
+      "assunto": "Inteligência Artificial e Regulação Algorítmica",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Digital, Tecnologia e Inovação",
+      "grupo": null,
+      "assunto": "Direito das Telecomunicações",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Digital, Tecnologia e Inovação",
+      "grupo": null,
+      "assunto": "Contratos de Tecnologia (SaaS, Cloud Computing, Licenciamento)",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Digital, Tecnologia e Inovação",
+      "grupo": null,
+      "assunto": "Criptoativos, Blockchain e Web3",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Digital, Tecnologia e Inovação",
+      "grupo": null,
+      "assunto": "Provas Digitais e Perícia Forense Computacional",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Digital, Tecnologia e Inovação",
+      "grupo": null,
+      "assunto": "Direito do Entretenimento Digital, Games e E-sports",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Digital, Tecnologia e Inovação",
+      "grupo": null,
+      "assunto": "Moderação de Conteúdo e Liberdade de Expressão Digital",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Eleitoral",
+      "grupo": null,
+      "assunto": "Organização da Justiça Eleitoral",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Eleitoral",
+      "grupo": null,
+      "assunto": "Direitos Políticos (Capacidade Eleitoral Ativa e Passiva)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Eleitoral",
+      "grupo": null,
+      "assunto": "Alistamento Eleitoral e Domicílio",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Eleitoral",
+      "grupo": null,
+      "assunto": "Inelegibilidades e Condições de Elegibilidade",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Eleitoral",
+      "grupo": null,
+      "assunto": "Partidos Políticos e Federações Partidárias",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Eleitoral",
+      "grupo": null,
+      "assunto": "Sistemas Eleitorais (Majoritário e Proporcional)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Eleitoral",
+      "grupo": null,
+      "assunto": "Registro de Candidaturas",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Eleitoral",
+      "grupo": null,
+      "assunto": "Financiamento de Campanhas e Prestação de Contas",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Eleitoral",
+      "grupo": null,
+      "assunto": "Propaganda Eleitoral e Poder de Polícia",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Eleitoral",
+      "grupo": null,
+      "assunto": "Pesquisa Eleitoral",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Eleitoral",
+      "grupo": null,
+      "assunto": "Crimes Eleitorais e Processo Penal Eleitoral",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Eleitoral",
+      "grupo": null,
+      "assunto": "Ações Eleitorais (AIJE, AIME, RCED, Representações)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Militar",
+      "grupo": null,
+      "assunto": "Organização das Forças Armadas e Forças Auxiliares",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Militar",
+      "grupo": null,
+      "assunto": "Estatuto dos Militares (Hierarquia e Disciplina)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Militar",
+      "grupo": null,
+      "assunto": "Direito Administrativo Disciplinar Militar",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Militar",
+      "grupo": null,
+      "assunto": "Direito Penal Militar",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Militar",
+      "grupo": null,
+      "assunto": "Direito Processual Penal Militar",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Militar",
+      "grupo": null,
+      "assunto": "Previdência e Remuneração Militar",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito da Saúde e Biodireito",
+      "grupo": null,
+      "assunto": "Direito Médico e Odontológico",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito da Saúde e Biodireito",
+      "grupo": null,
+      "assunto": "Responsabilidade Civil e Ética dos Profissionais de Saúde",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito da Saúde e Biodireito",
+      "grupo": null,
+      "assunto": "Direito Hospitalar e Gestão de Clínicas",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito da Saúde e Biodireito",
+      "grupo": null,
+      "assunto": "Direito Sanitário e Regulação (ANVISA)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito da Saúde e Biodireito",
+      "grupo": null,
+      "assunto": "Direito da Saúde Suplementar (Planos de Saúde)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito da Saúde e Biodireito",
+      "grupo": null,
+      "assunto": "Judicialização da Saúde Pública e Privada",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito da Saúde e Biodireito",
+      "grupo": "Biodireito e Bioética",
+      "assunto": "Reprodução Humana Assistida",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito da Saúde e Biodireito",
+      "grupo": "Biodireito e Bioética",
+      "assunto": "Engenharia Genética e Células-Tronco",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito da Saúde e Biodireito",
+      "grupo": "Biodireito e Bioética",
+      "assunto": "Transplantes de Órgãos e Tecidos",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito da Saúde e Biodireito",
+      "grupo": "Biodireito e Bioética",
+      "assunto": "Terminalidade da Vida (Eutanásia, Ortotanásia, Testamento Vital)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito da Saúde e Biodireito",
+      "grupo": "Biodireito e Bioética",
+      "assunto": "Pesquisa Clínica com Seres Humanos",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Desportivo",
+      "assunto": "Justiça Desportiva e Códigos Disciplinares",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Desportivo",
+      "assunto": "Contratos de Trabalho Desportivo e Direito de Arena/Imagem",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Desportivo",
+      "assunto": "Transferências Nacionais e Internacionais de Atletas (FIFA/CAS)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Desportivo",
+      "assunto": "Dopagem Esportiva",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Desportivo",
+      "assunto": "Sociedades Anônimas do Futebol (SAF)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Desportivo",
+      "assunto": "Apostas Esportivas (Bets)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito da Criança e do Adolescente",
+      "assunto": "Doutrina da Proteção Integral (ECA)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito da Criança e do Adolescente",
+      "assunto": "Adoção, Guarda e Tutela Infantojuvenil",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito da Criança e do Adolescente",
+      "assunto": "Ato Infracional e Medidas Socioeducativas",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito da Criança e do Adolescente",
+      "assunto": "Conselhos Tutelares e Rede de Proteção",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito do Idoso e das Pessoas com Deficiência",
+      "assunto": "Estatuto da Pessoa Idosa",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito do Idoso e das Pessoas com Deficiência",
+      "assunto": "Estatuto da Pessoa com Deficiência (Lei Brasileira de Inclusão)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito do Idoso e das Pessoas com Deficiência",
+      "assunto": "Acessibilidade e Curatela",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Antidiscriminatório e das Minorias",
+      "assunto": "Direito Racial e Quilombola",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Antidiscriminatório e das Minorias",
+      "assunto": "Direito Indígena",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Antidiscriminatório e das Minorias",
+      "assunto": "Direito de Gênero e Sexualidade (LGBTQIA+)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Antidiscriminatório e das Minorias",
+      "assunto": "Direito das Mulheres",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito dos Animais",
+      "assunto": "Proteção Jurídica da Fauna",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito dos Animais",
+      "assunto": "Direito Animalista e Senciência",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito do Entretenimento, Cultura e Mídia",
+      "assunto": "Direito Audiovisual e Fonográfico",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito do Entretenimento, Cultura e Mídia",
+      "assunto": "Direito da Moda (Fashion Law)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito do Entretenimento, Cultura e Mídia",
+      "assunto": "Direito de Imprensa e Liberdade de Expressão",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito do Entretenimento, Cultura e Mídia",
+      "assunto": "Leis de Incentivo à Cultura",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Educacional",
+      "assunto": "Regulação do Ensino Básico e Superior",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Educacional",
+      "assunto": "Contratos Educacionais",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Educacional",
+      "assunto": "Financiamento Estudantil e Inclusão Escolar",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito da Energia e Infraestrutura",
+      "assunto": "Direito do Petróleo, Gás e Biocombustíveis",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito da Energia e Infraestrutura",
+      "assunto": "Direito da Energia Elétrica",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito da Energia e Infraestrutura",
+      "assunto": "Direito Minerário",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito da Energia e Infraestrutura",
+      "assunto": "Direito Ferroviário e Rodoviário",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito da Energia e Infraestrutura",
+      "assunto": "Direito de Saneamento Básico",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Cooperativo e Terceiro Setor",
+      "assunto": "Atos Cooperativos e Sociedades Cooperativas",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Cooperativo e Terceiro Setor",
+      "assunto": "Associações, Fundações e Organizações Sociais (OS/OSCIP)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Econômico",
+      "assunto": "Ordem Econômica Constitucional",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Econômico",
+      "assunto": "Regulação de Mercados e Infraestrutura",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Econômico",
+      "assunto": "Defesa Comercial (Antidumping, Subsídios, Salvaguardas)",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Métodos Adequados de Solução de Conflitos (MASC / ADR)",
+      "assunto": "Arbitragem (Doméstica e Internacional)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Métodos Adequados de Solução de Conflitos (MASC / ADR)",
+      "assunto": "Mediação (Judicial e Extrajudicial)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Métodos Adequados de Solução de Conflitos (MASC / ADR)",
+      "assunto": "Conciliação",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Métodos Adequados de Solução de Conflitos (MASC / ADR)",
+      "assunto": "Negociação Jurídica",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Métodos Adequados de Solução de Conflitos (MASC / ADR)",
+      "assunto": "Dispute Boards (Comitês de Prevenção e Solução de Disputas)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Métodos Adequados de Solução de Conflitos (MASC / ADR)",
+      "assunto": "Justiça Restaurativa",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Métodos Adequados de Solução de Conflitos (MASC / ADR)",
+      "assunto": "Online Dispute Resolution (ODR)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Compliance, Riscos e Governança",
+      "assunto": "Programas de Integridade e Anticorrupção",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Compliance, Riscos e Governança",
+      "assunto": "Investigações Corporativas Internas",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Compliance, Riscos e Governança",
+      "assunto": "Prevenção à Lavagem de Dinheiro (PLD/FT)",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Compliance, Riscos e Governança",
+      "assunto": "Governança Ambiental, Social e Corporativa (ESG)",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Propedêutica, Fundamentos e Ciências Auxiliares do Direito",
+      "assunto": "Filosofia do Direito",
+      "repositorio": "Teoria-do-Direito---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Propedêutica, Fundamentos e Ciências Auxiliares do Direito",
+      "assunto": "Sociologia Jurídica",
+      "repositorio": "Teoria-do-Direito---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Propedêutica, Fundamentos e Ciências Auxiliares do Direito",
+      "assunto": "Teoria Geral do Direito",
+      "repositorio": "Teoria-do-Direito---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Propedêutica, Fundamentos e Ciências Auxiliares do Direito",
+      "assunto": "Hermenêutica Jurídica",
+      "repositorio": "Teoria-do-Direito---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Propedêutica, Fundamentos e Ciências Auxiliares do Direito",
+      "assunto": "História do Direito e Direito Romano",
+      "repositorio": "Teoria-do-Direito---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Propedêutica, Fundamentos e Ciências Auxiliares do Direito",
+      "assunto": "Antropologia Jurídica",
+      "repositorio": "Teoria-do-Direito---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Propedêutica, Fundamentos e Ciências Auxiliares do Direito",
+      "assunto": "Psicologia Jurídica",
+      "repositorio": "Teoria-do-Direito---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Propedêutica, Fundamentos e Ciências Auxiliares do Direito",
+      "assunto": "Medicina Legal",
+      "repositorio": "Teoria-do-Direito---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Propedêutica, Fundamentos e Ciências Auxiliares do Direito",
+      "assunto": "Análise Econômica do Direito (Law and Economics)",
+      "repositorio": "Teoria-do-Direito---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Propedêutica, Fundamentos e Ciências Auxiliares do Direito",
+      "assunto": "Jurimetria e Legal Analytics",
+      "repositorio": "Teoria-do-Direito---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Propedêutica, Fundamentos e Ciências Auxiliares do Direito",
+      "assunto": "Legal Design e Visual Law",
+      "repositorio": "Teoria-do-Direito---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Propedêutica, Fundamentos e Ciências Auxiliares do Direito",
+      "assunto": "Ética Profissional e Estatuto da Advocacia",
+      "repositorio": "Teoria-do-Direito---BR"
+    }
+  ],
+  "originais": [
+    {
+      "titulo": "Constituição da República Federativa do Brasil de 1988",
+      "fonte": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "pacote": "https://github.com/henrippeters/Direito-Publico---BR/blob/main/originais.zip",
+      "sha256": "9af575a08bc74fce65c884bb1e4d53d2ec6aa967cdea3d4a34de545207b09fdc"
+    },
+    {
+      "titulo": "Código de Processo Civil · Lei 13.105/2015",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html",
+      "pacote": "https://github.com/henrippeters/Direito-Publico---BR/blob/main/originais.zip",
+      "sha256": "0d7f8c9a0f67734cc047c3bea8bfabd57a7823f361d774041e11815822722821"
+    },
+    {
+      "titulo": "Lei Complementar 214/2025",
+      "fonte": "https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-normaatualizada-pl.html",
+      "pacote": "https://github.com/henrippeters/Direito-Publico---BR/blob/main/originais.zip",
+      "sha256": "dc87a43e7a4c293bc3c47817754286438db33a7c42472eb0400258e7707a2bde"
+    },
+    {
+      "titulo": "Código Penal",
+      "fonte": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html",
+      "pacote": "https://github.com/henrippeters/Direito-Publico---BR/blob/main/originais.zip",
+      "sha256": "57547f371c5dd6e609f453397d2098e3930876b03f7233096b0dff907832b3e4"
+    },
+    {
+      "titulo": "Código de Processo Penal",
+      "fonte": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-3689-3-outubro-1941-322206-normaatualizada-pe.html",
+      "pacote": "https://github.com/henrippeters/Direito-Publico---BR/blob/main/originais.zip",
+      "sha256": "e6e68e8afc1da9aeac8970fb106d7d49e88eec11d67db3b704c8c6db65c2fe0f"
+    },
+    {
+      "titulo": "Processo administrativo federal",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html",
+      "pacote": "https://github.com/henrippeters/Direito-Publico---BR/blob/main/originais.zip",
+      "sha256": "87cd4730fda84e28bdfc490c4cd6635b8eb86c98a4ab2daf29e380eb62c0a80b"
+    },
+    {
+      "titulo": "Código Civil · Lei 10.406/2002",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html",
+      "pacote": "https://github.com/henrippeters/Direito-Privado---BR/blob/main/originais.zip",
+      "sha256": "6ed7c19586b21355e998746a0620cea5c2f3e6a24036d7f3743b7d30330e5d90"
+    },
+    {
+      "titulo": "Lei das Sociedades por Ações · Lei 6.404/1976",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6404-15-dezembro-1976-368447-normaatualizada-pl.html",
+      "pacote": "https://github.com/henrippeters/Direito-Privado---BR/blob/main/originais.zip",
+      "sha256": "ee3f76848ce42def5e758ed77b994d2a5d05598c4e9dc8b43771c801aa4a854c"
+    },
+    {
+      "titulo": "Lei 6.015/1973 · Registros públicos",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6015-31-dezembro-1973-357511-normaatualizada-pl.html",
+      "pacote": "https://github.com/henrippeters/Direito-Privado---BR/blob/main/originais.zip",
+      "sha256": "a1e9c31547cbec54a7d410a881d7ef3718a269384b726a3ff17a576049d18791"
+    },
+    {
+      "titulo": "Consolidação das Leis do Trabalho",
+      "fonte": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-5452-1-maio-1943-415500-normaatualizada-pe.html",
+      "pacote": "https://github.com/henrippeters/Direito-Privado---BR/blob/main/originais.zip",
+      "sha256": "bac9366bde35fa457231982db4ae0bec87561441699f504cd1a21891ff6f4703"
+    },
+    {
+      "titulo": "Lei 6.385/1976 · Mercado de valores mobiliários",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6385-7-dezembro-1976-357234-normaatualizada-pl.html",
+      "pacote": "https://github.com/henrippeters/Digital-Econ-mico---BR/blob/main/originais.zip",
+      "sha256": "e23da186f0b1daa0108ea50e048cb5fc9adb91ed5575ab33373e32011f809c45"
+    },
+    {
+      "titulo": "Lei 14.478/2022 · Serviços de ativos virtuais",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/2022/lei-14478-21-dezembro-2022-793516-publicacaooriginal-166582-pl.html",
+      "pacote": "https://github.com/henrippeters/Digital-Econ-mico---BR/blob/main/originais.zip",
+      "sha256": "9617ff45185f0312a3ccffdd021649c418d75c508b5caedc1ec9530d57093ee0"
+    },
+    {
+      "titulo": "Lei 13.709/2018 · LGPD",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html",
+      "pacote": "https://github.com/henrippeters/Digital-Econ-mico---BR/blob/main/originais.zip",
+      "sha256": "5ade20f12d206504f3beb13a0595d144efc891229ad0e6badcebfa97a8a83596"
+    },
+    {
+      "titulo": "Lei 14.063/2020 · Assinaturas eletrônicas",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/2020/lei-14063-23-setembro-2020-790659-normaatualizada-pl.html",
+      "pacote": "https://github.com/henrippeters/Digital-Econ-mico---BR/blob/main/originais.zip",
+      "sha256": "90d7953868c7240ad64a0cd00e5ac839e576199044c67e551652b7d6f1de180c"
+    },
+    {
+      "titulo": "Lei 8.078/1990 · Código de Defesa do Consumidor",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-normaatualizada-pl.html",
+      "pacote": "https://github.com/henrippeters/Direitos-Especiais---BR/blob/main/originais.zip",
+      "sha256": "0f46ff9e5738563d855ff61d4d914017a7f265de248f331239da36d30af3a39d"
+    },
+    {
+      "titulo": "Estatuto da Criança e do Adolescente",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8069-13-julho-1990-372211-normaatualizada-pl.html",
+      "pacote": "https://github.com/henrippeters/Direitos-Especiais---BR/blob/main/originais.zip",
+      "sha256": "b846fb7376d7522d3b11e33122a9a84137fcdcd8950e8629f2e7d1a477d87ea6"
+    },
+    {
+      "titulo": "Planos de Benefícios da Previdência Social",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/1991/lei-8213-24-julho-1991-363650-normaatualizada-pl.html",
+      "pacote": "https://github.com/henrippeters/Direitos-Especiais---BR/blob/main/originais.zip",
+      "sha256": "c9279283248694d6c7cbe3659e3d540a18b9e5f78473c4457c01dcd173b71ae3"
+    },
+    {
+      "titulo": "Política Nacional do Meio Ambiente",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-6938-31-agosto-1981-366135-normaatualizada-pl.html",
+      "pacote": "https://github.com/henrippeters/Direitos-Especiais---BR/blob/main/originais.zip",
+      "sha256": "911009038dc0f16e5ca057c7372ed6189fa76a4f1e46616caadcbd726c5a0ab2"
+    },
+    {
+      "titulo": "Lei de Introdução às Normas do Direito Brasileiro",
+      "fonte": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-4657-4-setembro-1942-414605-normaatualizada-pe.html",
+      "pacote": "https://github.com/henrippeters/Teoria-do-Direito---BR/blob/main/originais.zip",
+      "sha256": "e2aa961baf8e36b8583c7b0a2b41b57b36f3ec02091ddbed571e4c41adbefca6"
+    }
+  ],
+  "orgaos": [
+    "https://github.com/henrippeters/CVM-BR",
+    "https://github.com/henrippeters/BC-BR",
+    "https://github.com/henrippeters/RFB"
+  ],
+  "criterio_de_lacuna": "Cada assunto aguarda inventário e reconciliação do inteiro teor por órgão, território, série e período. Um diploma de partida pode atender a múltiplos assuntos."
+}
