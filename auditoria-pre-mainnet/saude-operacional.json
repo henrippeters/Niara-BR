@@ -1,15 +1,15 @@
 {
-  "consulta": "2026-12-03T14:32:55.426009+00:00",
+  "consulta": "2026-12-04T08:41:32.540923+00:00",
   "colecoes": [
     {
       "repositorio": "BC-BR",
       "ultimo_sucesso_agendado": null,
       "ultima_execucao": {
-        "event": "push",
-        "created_at": "2026-12-03T12:22:47Z",
-        "status": "completed",
-        "conclusion": "success",
-        "html_url": "https://github.com/henrippeters/BC-BR/actions/runs/47105025958"
+        "event": "schedule",
+        "created_at": "2026-12-04T08:18:01Z",
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/henrippeters/BC-BR/actions/runs/47296318908"
       },
       "situacao": "sem_disparo_agendado_com_sucesso"
     },
@@ -18,10 +18,10 @@
       "ultimo_sucesso_agendado": null,
       "ultima_execucao": {
         "event": "push",
-        "created_at": "2026-12-03T12:22:48Z",
+        "created_at": "2026-12-03T15:12:34Z",
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/henrippeters/CVM-BR/actions/runs/47105029299"
+        "html_url": "https://github.com/henrippeters/CVM-BR/actions/runs/47135758687"
       },
       "situacao": "sem_disparo_agendado_com_sucesso"
     },
@@ -30,10 +30,10 @@
       "ultimo_sucesso_agendado": null,
       "ultima_execucao": {
         "event": "push",
-        "created_at": "2026-12-03T14:05:18Z",
+        "created_at": "2026-12-03T16:13:29Z",
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/henrippeters/RFB/actions/runs/47122696512"
+        "html_url": "https://github.com/henrippeters/RFB/actions/runs/47148014081"
       },
       "situacao": "sem_disparo_agendado_com_sucesso"
     },
