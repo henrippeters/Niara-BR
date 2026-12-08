@@ -1,21 +1,21 @@
 {
-  "consulta": "2026-12-06T22:02:10.112114+00:00",
+  "consulta": "2026-12-08T03:46:31.325858+00:00",
   "colecoes": [
     {
       "repositorio": "BC-BR",
       "ultimo_sucesso_agendado": {
         "event": "schedule",
-        "created_at": "2026-12-06T17:07:05Z",
+        "created_at": "2026-12-07T21:52:00Z",
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/henrippeters/BC-BR/actions/runs/47677141030"
+        "html_url": "https://github.com/henrippeters/BC-BR/actions/runs/47927685985"
       },
       "ultima_execucao": {
         "event": "schedule",
-        "created_at": "2026-12-06T17:07:05Z",
+        "created_at": "2026-12-07T21:52:00Z",
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/henrippeters/BC-BR/actions/runs/47677141030"
+        "html_url": "https://github.com/henrippeters/BC-BR/actions/runs/47927685985"
       },
       "situacao": "horario_verificado"
     },
@@ -23,17 +23,17 @@
       "repositorio": "CVM-BR",
       "ultimo_sucesso_agendado": {
         "event": "schedule",
-        "created_at": "2026-12-06T17:27:37Z",
+        "created_at": "2026-12-07T22:08:11Z",
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/henrippeters/CVM-BR/actions/runs/47679240597"
+        "html_url": "https://github.com/henrippeters/CVM-BR/actions/runs/47930716010"
       },
       "ultima_execucao": {
         "event": "schedule",
-        "created_at": "2026-12-06T17:27:37Z",
+        "created_at": "2026-12-07T22:08:11Z",
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/henrippeters/CVM-BR/actions/runs/47679240597"
+        "html_url": "https://github.com/henrippeters/CVM-BR/actions/runs/47930716010"
       },
       "situacao": "horario_verificado"
     },
@@ -41,53 +41,163 @@
       "repositorio": "RFB",
       "ultimo_sucesso_agendado": {
         "event": "schedule",
-        "created_at": "2026-12-06T17:16:42Z",
+        "created_at": "2026-12-07T23:03:47Z",
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/henrippeters/RFB/actions/runs/47678128767"
+        "html_url": "https://github.com/henrippeters/RFB/actions/runs/47940552400"
       },
-      "situacao": "consulta_indisponivel",
-      "erro": "HTTP Error 403: rate limit exceeded"
+      "ultima_execucao": {
+        "event": "schedule",
+        "created_at": "2026-12-07T23:03:47Z",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/henrippeters/RFB/actions/runs/47940552400"
+      },
+      "situacao": "horario_verificado"
     },
     {
       "repositorio": "Teoria-do-Direito---BR",
-      "situacao": "consulta_indisponivel",
-      "erro": "HTTP Error 403: rate limit exceeded"
+      "ultimo_sucesso_agendado": {
+        "event": "schedule",
+        "created_at": "2026-12-07T21:44:44Z",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/henrippeters/Teoria-do-Direito---BR/actions/runs/47926335171"
+      },
+      "ultima_execucao": {
+        "event": "schedule",
+        "created_at": "2026-12-07T21:44:44Z",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/henrippeters/Teoria-do-Direito---BR/actions/runs/47926335171"
+      },
+      "situacao": "horario_verificado"
     },
     {
       "repositorio": "Direito-Publico---BR",
-      "situacao": "consulta_indisponivel",
-      "erro": "HTTP Error 403: rate limit exceeded"
+      "ultimo_sucesso_agendado": {
+        "event": "schedule",
+        "created_at": "2026-12-07T22:50:56Z",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/henrippeters/Direito-Publico---BR/actions/runs/47938371549"
+      },
+      "ultima_execucao": {
+        "event": "schedule",
+        "created_at": "2026-12-07T22:50:56Z",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/henrippeters/Direito-Publico---BR/actions/runs/47938371549"
+      },
+      "situacao": "horario_verificado"
     },
     {
       "repositorio": "Direito-Privado---BR",
-      "situacao": "consulta_indisponivel",
-      "erro": "HTTP Error 403: rate limit exceeded"
+      "ultimo_sucesso_agendado": {
+        "event": "schedule",
+        "created_at": "2026-12-07T23:49:42Z",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/henrippeters/Direito-Privado---BR/actions/runs/47948077150"
+      },
+      "ultima_execucao": {
+        "event": "schedule",
+        "created_at": "2026-12-07T23:49:42Z",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/henrippeters/Direito-Privado---BR/actions/runs/47948077150"
+      },
+      "situacao": "horario_verificado"
     },
     {
       "repositorio": "Direitos-Especiais---BR",
-      "situacao": "consulta_indisponivel",
-      "erro": "HTTP Error 403: rate limit exceeded"
+      "ultimo_sucesso_agendado": {
+        "event": "schedule",
+        "created_at": "2026-12-07T21:58:38Z",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/henrippeters/Direitos-Especiais---BR/actions/runs/47928903965"
+      },
+      "ultima_execucao": {
+        "event": "schedule",
+        "created_at": "2026-12-07T21:58:38Z",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/henrippeters/Direitos-Especiais---BR/actions/runs/47928903965"
+      },
+      "situacao": "horario_verificado"
     },
     {
       "repositorio": "Digital-Economic---BR",
-      "situacao": "consulta_indisponivel",
-      "erro": "HTTP Error 403: rate limit exceeded"
+      "ultimo_sucesso_agendado": {
+        "event": "schedule",
+        "created_at": "2026-12-06T18:04:46Z",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/henrippeters/Digital-Economic---BR/actions/runs/47682996289"
+      },
+      "ultima_execucao": {
+        "event": "schedule",
+        "created_at": "2026-12-07T23:08:43Z",
+        "status": "completed",
+        "conclusion": "failure",
+        "html_url": "https://github.com/henrippeters/Digital-Economic---BR/actions/runs/47941395323"
+      },
+      "situacao": "horario_verificado"
     },
     {
       "repositorio": "CF-EUA",
-      "situacao": "consulta_indisponivel",
-      "erro": "HTTP Error 403: rate limit exceeded"
+      "ultimo_sucesso_agendado": {
+        "event": "schedule",
+        "created_at": "2026-12-07T23:56:27Z",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/henrippeters/CF-EUA/actions/runs/47949127416"
+      },
+      "ultima_execucao": {
+        "event": "schedule",
+        "created_at": "2026-12-07T23:56:27Z",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/henrippeters/CF-EUA/actions/runs/47949127416"
+      },
+      "situacao": "horario_verificado"
     },
     {
       "repositorio": "FED-USA",
-      "situacao": "consulta_indisponivel",
-      "erro": "HTTP Error 403: rate limit exceeded"
+      "ultimo_sucesso_agendado": {
+        "event": "schedule",
+        "created_at": "2026-12-07T22:05:07Z",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/henrippeters/FED-USA/actions/runs/47930119577"
+      },
+      "ultima_execucao": {
+        "event": "schedule",
+        "created_at": "2026-12-07T22:05:07Z",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/henrippeters/FED-USA/actions/runs/47930119577"
+      },
+      "situacao": "horario_verificado"
     },
     {
       "repositorio": "SEC-EUA",
-      "situacao": "consulta_indisponivel",
-      "erro": "HTTP Error 403: rate limit exceeded"
+      "ultimo_sucesso_agendado": {
+        "event": "schedule",
+        "created_at": "2026-12-07T23:18:56Z",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/henrippeters/SEC-EUA/actions/runs/47943129614"
+      },
+      "ultima_execucao": {
+        "event": "schedule",
+        "created_at": "2026-12-07T23:18:56Z",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/henrippeters/SEC-EUA/actions/runs/47943129614"
+      },
+      "situacao": "horario_verificado"
     }
   ]
 }
