@@ -1,21 +1,21 @@
 {
-  "consulta": "2026-12-08T03:46:31.325858+00:00",
+  "consulta": "2026-12-09T00:57:18.637335+00:00",
   "colecoes": [
     {
       "repositorio": "BC-BR",
       "ultimo_sucesso_agendado": {
         "event": "schedule",
-        "created_at": "2026-12-07T21:52:00Z",
+        "created_at": "2026-12-08T20:24:53Z",
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/henrippeters/BC-BR/actions/runs/47927685985"
+        "html_url": "https://github.com/henrippeters/BC-BR/actions/runs/48153475072"
       },
       "ultima_execucao": {
         "event": "schedule",
-        "created_at": "2026-12-07T21:52:00Z",
+        "created_at": "2026-12-08T20:24:53Z",
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/henrippeters/BC-BR/actions/runs/47927685985"
+        "html_url": "https://github.com/henrippeters/BC-BR/actions/runs/48153475072"
       },
       "situacao": "horario_verificado"
     },
@@ -23,17 +23,17 @@
       "repositorio": "CVM-BR",
       "ultimo_sucesso_agendado": {
         "event": "schedule",
-        "created_at": "2026-12-07T22:08:11Z",
+        "created_at": "2026-12-08T20:51:59Z",
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/henrippeters/CVM-BR/actions/runs/47930716010"
+        "html_url": "https://github.com/henrippeters/CVM-BR/actions/runs/48158633716"
       },
       "ultima_execucao": {
         "event": "schedule",
-        "created_at": "2026-12-07T22:08:11Z",
+        "created_at": "2026-12-08T20:51:59Z",
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/henrippeters/CVM-BR/actions/runs/47930716010"
+        "html_url": "https://github.com/henrippeters/CVM-BR/actions/runs/48158633716"
       },
       "situacao": "horario_verificado"
     },
@@ -41,17 +41,17 @@
       "repositorio": "RFB",
       "ultimo_sucesso_agendado": {
         "event": "schedule",
-        "created_at": "2026-12-07T23:03:47Z",
+        "created_at": "2026-12-08T20:41:35Z",
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/henrippeters/RFB/actions/runs/47940552400"
+        "html_url": "https://github.com/henrippeters/RFB/actions/runs/48156657943"
       },
       "ultima_execucao": {
         "event": "schedule",
-        "created_at": "2026-12-07T23:03:47Z",
+        "created_at": "2026-12-08T20:41:35Z",
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/henrippeters/RFB/actions/runs/47940552400"
+        "html_url": "https://github.com/henrippeters/RFB/actions/runs/48156657943"
       },
       "situacao": "horario_verificado"
     },
@@ -59,17 +59,17 @@
       "repositorio": "Teoria-do-Direito---BR",
       "ultimo_sucesso_agendado": {
         "event": "schedule",
-        "created_at": "2026-12-07T21:44:44Z",
+        "created_at": "2026-12-08T20:16:58Z",
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/henrippeters/Teoria-do-Direito---BR/actions/runs/47926335171"
+        "html_url": "https://github.com/henrippeters/Teoria-do-Direito---BR/actions/runs/48151940973"
       },
       "ultima_execucao": {
         "event": "schedule",
-        "created_at": "2026-12-07T21:44:44Z",
+        "created_at": "2026-12-08T20:16:58Z",
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/henrippeters/Teoria-do-Direito---BR/actions/runs/47926335171"
+        "html_url": "https://github.com/henrippeters/Teoria-do-Direito---BR/actions/runs/48151940973"
       },
       "situacao": "horario_verificado"
     },
@@ -77,17 +77,17 @@
       "repositorio": "Direito-Publico---BR",
       "ultimo_sucesso_agendado": {
         "event": "schedule",
-        "created_at": "2026-12-07T22:50:56Z",
+        "created_at": "2026-12-08T21:21:32Z",
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/henrippeters/Direito-Publico---BR/actions/runs/47938371549"
+        "html_url": "https://github.com/henrippeters/Direito-Publico---BR/actions/runs/48164268304"
       },
       "ultima_execucao": {
         "event": "schedule",
-        "created_at": "2026-12-07T22:50:56Z",
+        "created_at": "2026-12-08T21:21:32Z",
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/henrippeters/Direito-Publico---BR/actions/runs/47938371549"
+        "html_url": "https://github.com/henrippeters/Direito-Publico---BR/actions/runs/48164268304"
       },
       "situacao": "horario_verificado"
     },
@@ -95,17 +95,17 @@
       "repositorio": "Direito-Privado---BR",
       "ultimo_sucesso_agendado": {
         "event": "schedule",
-        "created_at": "2026-12-07T23:49:42Z",
+        "created_at": "2026-12-08T21:56:42Z",
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/henrippeters/Direito-Privado---BR/actions/runs/47948077150"
+        "html_url": "https://github.com/henrippeters/Direito-Privado---BR/actions/runs/48170847259"
       },
       "ultima_execucao": {
         "event": "schedule",
-        "created_at": "2026-12-07T23:49:42Z",
+        "created_at": "2026-12-08T21:56:42Z",
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/henrippeters/Direito-Privado---BR/actions/runs/47948077150"
+        "html_url": "https://github.com/henrippeters/Direito-Privado---BR/actions/runs/48170847259"
       },
       "situacao": "horario_verificado"
     },
@@ -113,17 +113,17 @@
       "repositorio": "Direitos-Especiais---BR",
       "ultimo_sucesso_agendado": {
         "event": "schedule",
-        "created_at": "2026-12-07T21:58:38Z",
+        "created_at": "2026-12-08T20:36:12Z",
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/henrippeters/Direitos-Especiais---BR/actions/runs/47928903965"
+        "html_url": "https://github.com/henrippeters/Direitos-Especiais---BR/actions/runs/48155646004"
       },
       "ultima_execucao": {
         "event": "schedule",
-        "created_at": "2026-12-07T21:58:38Z",
+        "created_at": "2026-12-08T20:36:12Z",
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/henrippeters/Direitos-Especiais---BR/actions/runs/47928903965"
+        "html_url": "https://github.com/henrippeters/Direitos-Especiais---BR/actions/runs/48155646004"
       },
       "situacao": "horario_verificado"
     },
@@ -131,17 +131,17 @@
       "repositorio": "Digital-Economic---BR",
       "ultimo_sucesso_agendado": {
         "event": "schedule",
-        "created_at": "2026-12-06T18:04:46Z",
+        "created_at": "2026-12-08T21:29:49Z",
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/henrippeters/Digital-Economic---BR/actions/runs/47682996289"
+        "html_url": "https://github.com/henrippeters/Digital-Economic---BR/actions/runs/48165826200"
       },
       "ultima_execucao": {
         "event": "schedule",
-        "created_at": "2026-12-07T23:08:43Z",
+        "created_at": "2026-12-08T21:29:49Z",
         "status": "completed",
-        "conclusion": "failure",
-        "html_url": "https://github.com/henrippeters/Digital-Economic---BR/actions/runs/47941395323"
+        "conclusion": "success",
+        "html_url": "https://github.com/henrippeters/Digital-Economic---BR/actions/runs/48165826200"
       },
       "situacao": "horario_verificado"
     },
@@ -149,17 +149,17 @@
       "repositorio": "CF-EUA",
       "ultimo_sucesso_agendado": {
         "event": "schedule",
-        "created_at": "2026-12-07T23:56:27Z",
+        "created_at": "2026-12-08T22:00:00Z",
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/henrippeters/CF-EUA/actions/runs/47949127416"
+        "html_url": "https://github.com/henrippeters/CF-EUA/actions/runs/48171432898"
       },
       "ultima_execucao": {
         "event": "schedule",
-        "created_at": "2026-12-07T23:56:27Z",
+        "created_at": "2026-12-08T22:00:00Z",
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/henrippeters/CF-EUA/actions/runs/47949127416"
+        "html_url": "https://github.com/henrippeters/CF-EUA/actions/runs/48171432898"
       },
       "situacao": "horario_verificado"
     },
@@ -167,17 +167,17 @@
       "repositorio": "FED-USA",
       "ultimo_sucesso_agendado": {
         "event": "schedule",
-        "created_at": "2026-12-07T22:05:07Z",
+        "created_at": "2026-12-08T20:47:45Z",
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/henrippeters/FED-USA/actions/runs/47930119577"
+        "html_url": "https://github.com/henrippeters/FED-USA/actions/runs/48157827628"
       },
       "ultima_execucao": {
         "event": "schedule",
-        "created_at": "2026-12-07T22:05:07Z",
+        "created_at": "2026-12-08T20:47:45Z",
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/henrippeters/FED-USA/actions/runs/47930119577"
+        "html_url": "https://github.com/henrippeters/FED-USA/actions/runs/48157827628"
       },
       "situacao": "horario_verificado"
     },
@@ -185,17 +185,17 @@
       "repositorio": "SEC-EUA",
       "ultimo_sucesso_agendado": {
         "event": "schedule",
-        "created_at": "2026-12-07T23:18:56Z",
+        "created_at": "2026-12-08T21:35:16Z",
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/henrippeters/SEC-EUA/actions/runs/47943129614"
+        "html_url": "https://github.com/henrippeters/SEC-EUA/actions/runs/48166885595"
       },
       "ultima_execucao": {
         "event": "schedule",
-        "created_at": "2026-12-07T23:18:56Z",
+        "created_at": "2026-12-08T21:35:16Z",
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/henrippeters/SEC-EUA/actions/runs/47943129614"
+        "html_url": "https://github.com/henrippeters/SEC-EUA/actions/runs/48166885595"
       },
       "situacao": "horario_verificado"
     }
